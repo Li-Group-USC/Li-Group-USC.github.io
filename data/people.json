@@ -1,0 +1,192 @@
+{
+  "pi": {
+    "name": "Zhenglu Li",
+    "title": "Assistant Professor",
+    "affiliation": "Mork Family Department of Chemical Engineering and Materials Science",
+    "photo": "/img/people/zhenglu-li.jpg",
+    "email": "zhenglul@usc.edu",
+    "office": "VHE 508",
+    "links": [
+      {
+        "label": "Faculty profile",
+        "url": "https://chems.usc.edu/directory/faculty/profile/?lname=Li&fname=Zhenglu"
+      },
+      {
+        "label": "CV",
+        "url": "https://viterbi.usc.edu/directory/cv/li_zhenglu_cv.pdf"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=H71dVrcAAAAJ&hl=en"
+      }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Postdoctoral Researchers",
+      "members": [
+        {
+          "name": "Chih-En (Andy) Hsu",
+          "role": "Postdoctoral Researcher",
+          "photo": "/img/people/chih-en-hsu.jpg",
+          "education": [
+            "Ph.D. in Physics, Tamkang University (2024)",
+            "B.S. (2021) and M.Sc. (2022) in Physics, Tamkang University"
+          ],
+          "email": "andyamygto@gmail.com"
+        },
+        {
+          "name": "Namana Venkatareddy",
+          "role": "Postdoctoral Researcher",
+          "photo": "/img/people/namana-venkatareddy.jpg",
+          "education": [
+            "Ph.D., Indian Institute of Science"
+          ]
+        },
+        {
+          "name": "Mingrui Lai",
+          "role": "Postdoctoral Researcher (incoming)",
+          "photo": "/img/people/mingrui-lai.jpg",
+          "education": [
+            "Ph.D., National University of Singapore"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ph.D. Students",
+      "members": [
+        {
+          "name": "Zien Zhu",
+          "role": "Ph.D. Student",
+          "photo": "/img/people/zien-zhu.jpg",
+          "education": [
+            "B.S. in Physics, University of Science and Technology of China (2023)"
+          ],
+          "email": "zienzhu@usc.edu"
+        },
+        {
+          "name": "Benran Zhang",
+          "role": "Ph.D. Student",
+          "photo": "/img/people/benran-zhang.jpg",
+          "education": [
+            "B.S. (2024) and M.Sc. (2025) in Computer Science, University of Southern California"
+          ],
+          "email": "jimyzhan@usc.edu",
+          "photoPosition": "50% 20%"
+        },
+        {
+          "name": "Yunshuo Tian",
+          "role": "Ph.D. Student",
+          "photo": "/img/people/yunshuo-tian.jpg",
+          "photoPosition": "45% 20%",
+          "education": [
+            "B.S. in Physics, University of California, Santa Barbara (2026)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Visiting Researchers",
+      "members": []
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Byeongchan Lee",
+      "role": "Visiting student",
+      "affiliation": "Sogang University",
+      "year": 2026
+    },
+    {
+      "name": "Zhenfa Zheng",
+      "role": "Postdoctoral Researcher",
+      "year": 2026
+    },
+    {
+      "name": "Kelly Luo",
+      "role": "CURVE undergraduate student",
+      "affiliation": "University of Southern California",
+      "year": 2026
+    },
+    {
+      "name": "Yiting Deng",
+      "role": "Undergraduate student",
+      "affiliation": "Hong Kong Polytechnic University",
+      "year": 2025
+    },
+    {
+      "name": "Jingyang You",
+      "role": "Postdoctoral Researcher",
+      "year": 2024
+    },
+    {
+      "name": "Katherine Pettersen",
+      "role": "Master’s student",
+      "year": 2024
+    },
+    {
+      "name": "Josiah Turner",
+      "role": "Undergraduate student",
+      "affiliation": "University of California, Santa Barbara",
+      "year": 2024
+    },
+    {
+      "name": "Hamza Qureshi",
+      "role": "Undergraduate student",
+      "affiliation": "University of Southern California",
+      "year": 2024
+    },
+    {
+      "name": "Christina Stone",
+      "role": "Undergraduate student",
+      "affiliation": "University of Southern California",
+      "year": 2024
+    },
+    {
+      "name": "Fiona Fan",
+      "role": "Undergraduate student",
+      "affiliation": "Rhode Island School of Design",
+      "year": 2024
+    },
+    {
+      "name": "Ogo Mgbemeje",
+      "role": "Viterbi Summer Institute Program",
+      "year": 2024
+    },
+    {
+      "name": "Xander",
+      "role": "SHINE high-school student",
+      "year": 2024
+    },
+    {
+      "name": "Aiden",
+      "role": "SHINE high-school student",
+      "year": 2024
+    },
+    {
+      "name": "Yi-Shiuan Huang",
+      "role": "Visiting student",
+      "affiliation": "Institute of Atomic and Molecular Sciences, Academia Sinica",
+      "year": 2023
+    },
+    {
+      "name": "Rui Zhang",
+      "role": "Visiting student",
+      "affiliation": "Fudan University",
+      "year": 2023
+    },
+    {
+      "name": "Carter",
+      "role": "SHINE high-school student",
+      "affiliation": "Sage Hill School",
+      "year": 2023
+    },
+    {
+      "name": "Easan",
+      "role": "SHINE high-school student",
+      "affiliation": "Crescenta Valley High School",
+      "year": 2023
+    }
+  ]
+}

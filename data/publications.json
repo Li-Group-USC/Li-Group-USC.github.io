@@ -1,0 +1,644 @@
+{
+  "source": "Z. Li CV (May 20, 2026) for papers 1–46 and corresponding authors (underlined in CV); Google Scholar for newer items; all journal metadata checked against Crossref, preprints against arXiv. Corresponding authors for papers not on the CV are from the publisher page.",
+  "scholar": "https://scholar.google.com/citations?user=H71dVrcAAAAJ&hl=en",
+  "items": [
+    {
+      "id": "52",
+      "n": 52,
+      "year": 2026,
+      "status": "published",
+      "selected": true,
+      "authors": "Z. Zhu, C.-E. Hsu, B. Zhang, Z. Zheng, M. Del Ben, A. M. Alvertis, H.-C. Hsueh, and <strong>Z. Li</strong>*",
+      "title": "Many-body correlation effects in Fröhlich electron-phonon coupling",
+      "venue": "Phys. Rev. Lett. <strong>137</strong>, 146401",
+      "url": "https://doi.org/10.1103/2r8c-qw21"
+    },
+    {
+      "id": "51",
+      "n": 51,
+      "year": 2026,
+      "status": "published",
+      "authors": "J. Zhou, B. Zhou, C.-E. Hsu, K. Pettersen, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, <strong>Z. Li</strong>, Y. Huang, and X. Duan*",
+      "title": "Molecular engineering stabilizes the commensurate charge density wave state in 1<em>T</em>-TaS<sub>2</sub>/arginine hybrid superlattices",
+      "venue": "Nature Chem.",
+      "url": "https://doi.org/10.1038/s41557-026-02241-3"
+    },
+    {
+      "id": "50",
+      "n": 50,
+      "year": 2026,
+      "status": "published",
+      "authors": "D. Yang, J. Liang, H. Hu, N. Kaushal, C.-E. Hsu, K. Watanabe, T. Taniguchi, J. I. Dadap, <strong>Z. Li</strong>, M. Franz, and Z. Ye*",
+      "title": "Correlated insulating states in slow Dirac fermions on a honeycomb moiré superlattice",
+      "venue": "Nature Commun. <strong>17</strong>, 9752",
+      "url": "https://doi.org/10.1038/s41467-026-76783-y"
+    },
+    {
+      "id": "49",
+      "n": 49,
+      "year": 2026,
+      "status": "published",
+      "authors": "K. Zhang, M.-R. Cai, T. Bhagde, L. Lam, B. Zhang, C.-E. Hsu, Z. Zhu, M. Iwai, S. Takahashi, Q. Li, S.-J. Yang, <strong>Z. Li</strong>, and G. R. Fleming*",
+      "title": "Vibronic coherence in a minimal pigment–protein complex probed by two-dimensional electronic-vibrational spectroscopy",
+      "venue": "J. Phys. Chem. B <strong>130</strong>, 8363",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c02486"
+    },
+    {
+      "id": "48",
+      "n": 48,
+      "year": 2026,
+      "status": "published",
+      "authors": "R. Mori, Y. Lin*, Y.-H. Chan, W. Lee, L.-S. Lu, <strong>Z. Li</strong>, K. Kawaguchi, W.-H. Chang, C.-K. Shih, S. G. Louie, and A. Lanzara*",
+      "title": "Tracking the ultrafast Mott-crossover of electron-hole pairs of excitonic states",
+      "venue": "Commun. Mater.",
+      "url": "https://doi.org/10.1038/s43246-026-01231-9"
+    },
+    {
+      "id": "47",
+      "n": 47,
+      "year": 2026,
+      "status": "published",
+      "authors": "N. M. Tubman*, C. J. N. Coveney, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
+      "title": "Theory of <em>ab initio</em> downfolding with arbitrary-range electron-phonon coupling",
+      "venue": "Phys. Rev. B <strong>113</strong>, 245144",
+      "url": "https://doi.org/10.1103/7hqv-hn2v"
+    },
+    {
+      "id": "46",
+      "n": 46,
+      "year": 2026,
+      "status": "published",
+      "selected": true,
+      "authors": "N. Pant, S. Tiwari, S. G. Louie, <strong>Z. Li</strong>, and F. Giustino*",
+      "title": "First-principles predictions of carrier mobility with record accuracy using <em>GW</em> perturbation theory",
+      "venue": "Phys. Rev. Lett. <strong>137</strong>, 056303",
+      "url": "https://doi.org/10.1103/83vn-7zyw"
+    },
+    {
+      "id": "45",
+      "n": 45,
+      "year": 2026,
+      "status": "published",
+      "selected": true,
+      "authors": "X. Gong, <strong>Z. Li</strong>, and S. G. Louie*",
+      "title": "Large many-electron effects in the temperature-dependent electron-phonon renormalization of semiconductor band gaps",
+      "venue": "Phys. Rev. Lett. <strong>136</strong>, 216401",
+      "url": "https://doi.org/10.1103/6m5p-mmg3"
+    },
+    {
+      "id": "44",
+      "n": 44,
+      "year": 2026,
+      "status": "published",
+      "selected": true,
+      "authors": "J.-Y. You<sup>†</sup>, C.-E. Hsu<sup>†</sup>, Z. Zhu, B. Zhang, Z. Ye, M. H. Naik, T. Cao, H.-C. Hsueh, S. G. Louie*, M. Del Ben*, and <strong>Z. Li</strong>*",
+      "title": "Moiré excitons in generalized Wigner crystals",
+      "venue": "Proc. Natl. Acad. Sci. <strong>123</strong>, e2531259123",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2531259123",
+      "press": [
+        {
+          "label": "USC Viterbi",
+          "url": "https://viterbischool.usc.edu/news/2026/04/how-does-electron-structure-impact-light-responses-in-moire-materials/"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "n": 43,
+      "year": 2026,
+      "status": "published",
+      "authors": "C. Wang<sup>†</sup>, J. Ruan<sup>†</sup>, S. R. Craig<sup>†</sup>, <strong>Z. Li</strong><sup>†</sup>, Y. Deng, S. G. Louie*, and C. Shi*",
+      "title": "Layer-resolved flat-band excitations in magic-angle twisted bilayer phononic graphene",
+      "venue": "Phys. Rev. B <strong>113</strong>, 024306",
+      "url": "https://doi.org/10.1103/yspj-ctmr"
+    },
+    {
+      "id": "42",
+      "n": 42,
+      "year": 2025,
+      "status": "published",
+      "selected": true,
+      "authors": "B. Zhang, D. Weinberg, C.-E. Hsu, A. R. Altman, Y. Shi, J. B. White III, D. Vigil-Fowler, S. G. Louie, J. R. Deslippe, F. H. da Jornada, <strong>Z. Li</strong>*, and M. Del Ben*",
+      "title": "Advancing quantum many-body <em>GW</em> calculations on exascale supercomputing platforms",
+      "venue": "SC25: International Conference for High Performance Computing, Networking, Storage, and Analysis <strong>1</strong>, 48",
+      "url": "https://doi.org/10.1145/3712285.3772093",
+      "note": "Gordon Bell Prize finalist",
+      "press": [
+        {
+          "label": "OLCF",
+          "url": "https://www.olcf.ornl.gov/2025/11/17/frontier-simulations-spin-up-new-details-for-quantum-understanding/"
+        },
+        {
+          "label": "ALCF",
+          "url": "https://www.alcf.anl.gov/news/argonne-s-aurora-supercomputer-helps-power-breakthrough-simulations-quantum-materials"
+        },
+        {
+          "label": "NERSC",
+          "url": "https://cs.lbl.gov/news-and-events/news/2025/nersc-supports-two-gordon-bell-finalists/"
+        },
+        {
+          "label": "Intel",
+          "url": "https://community.intel.com/t5/Blogs/Tech-Innovation/Artificial-Intelligence-AI/Argonne-s-Aurora-Supercomputer-Helps-Power-Breakthrough/post/1726379"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "n": 41,
+      "year": 2025,
+      "status": "published",
+      "authors": "W. Tang, <strong>Z. Li</strong>, C. Chen, Y. He, and S. G. Louie*",
+      "title": "Nonexcitonic mechanism for electronic and structural phase transitions in Ta<sub>2</sub>Ni(Se,S)<sub>5</sub>",
+      "venue": "Phys. Rev. B <strong>112</strong>, L201106",
+      "url": "https://doi.org/10.1103/ljbf-n12y"
+    },
+    {
+      "id": "40",
+      "n": 40,
+      "year": 2025,
+      "status": "published",
+      "authors": "X. Du, Y. L. Wang, Y. D. Li, Y. T. Cao, M. X. Zhang, C. Y. Pei, J. M. Yang, W. X. Zhao, K. Y. Zhai, Z. K. Liu, Z. W. Li, J. K. Zhao, Z. T. Liu, D. W. Shen, <strong>Z. Li</strong>, Y. He, Y. L. Chen, Y. P. Qi, H. J. Guo, and L. X. Yang*",
+      "title": "Dichotomy in low- and high-energy band renormalizations in trilayer nickelate La<sub>4</sub>Ni<sub>3</sub>O<sub>10</sub>: A comparison with cuprates",
+      "venue": "Phys. Rev. Lett. <strong>135</strong>, 146506",
+      "url": "https://doi.org/10.1103/smkf-k7wq"
+    },
+    {
+      "id": "39",
+      "n": 39,
+      "year": 2025,
+      "status": "published",
+      "authors": "F. Zhao, Y.-H. Chan, <strong>Z. Li</strong>, and S. G. Louie*",
+      "title": "Excitonic effects and quasiparticle band renormalization of poly(<em>p</em>-phenylene vinylene) polymer crystals",
+      "venue": "Phys. Rev. B <strong>112</strong>, 125153",
+      "url": "https://doi.org/10.1103/fvzm-j97j"
+    },
+    {
+      "id": "38",
+      "n": 38,
+      "year": 2025,
+      "status": "published",
+      "authors": "Y.-H. Chan*, <strong>Z. Li</strong>, and S. G. Louie",
+      "title": "Excitonic effects on infrared vibrational and Raman spectroscopy from first principles",
+      "venue": "Phys. Rev. B <strong>112</strong>, 024308",
+      "url": "https://doi.org/10.1103/mh4x-7qyr"
+    },
+    {
+      "id": "37",
+      "n": 37,
+      "year": 2025,
+      "status": "published",
+      "authors": "E. Kogler, D. Spath, R. Lucrezi, H. Mori, Z. Zhu, <strong>Z. Li</strong>, E. R. Margine, and C. Heil*",
+      "title": "IsoME: Streamlining high-precision Eliashberg calculations",
+      "venue": "Comput. Phys. Commun. <strong>315</strong>, 109720",
+      "url": "https://doi.org/10.1016/j.cpc.2025.109720"
+    },
+    {
+      "id": "36",
+      "n": 36,
+      "year": 2025,
+      "status": "published",
+      "authors": "T.-H. Wu, C.-E. Hsu, R. K. Ulaganathan, R. Sankar, <strong>Z. Li</strong>, C.-C. Lee, C.-S. Chang, and K.-H. Lin*",
+      "title": "Anisotropic screening of excitons in van der Waals materials",
+      "venue": "npj 2D Mater. Appl. <strong>9</strong>, 37",
+      "url": "https://www.nature.com/articles/s41699-025-00565-1"
+    },
+    {
+      "id": "35",
+      "n": 35,
+      "year": 2025,
+      "status": "published",
+      "selected": true,
+      "authors": "J.-Y. You, C.-E. Hsu, M. Del Ben, and <strong>Z. Li</strong>*",
+      "title": "Diverse manifestations of electron-phonon coupling in a kagome superconductor",
+      "venue": "Phys. Rev. Lett. <strong>134</strong>, 106401",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.106401",
+      "press": [
+        {
+          "label": "USC Viterbi",
+          "url": "https://viterbischool.usc.edu/news/2025/04/new-insight-into-unique-kagome-superconductors-that-could-advance-applications-of-quantum-materials/"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "n": 34,
+      "year": 2025,
+      "status": "published",
+      "selected": true,
+      "authors": "J.-Y. You, Z. Zhu, M. Del Ben, W. Chen, and <strong>Z. Li</strong>*",
+      "title": "Unlikelihood of a phonon mechanism for the high-temperature superconductivity in La<sub>3</sub>Ni<sub>2</sub>O<sub>7</sub>",
+      "venue": "npj Comput. Mater. <strong>11</strong>, 3",
+      "url": "https://www.nature.com/articles/s41524-024-01483-4"
+    },
+    {
+      "id": "33",
+      "n": 33,
+      "year": 2024,
+      "status": "published",
+      "authors": "W. Lee, A. M. Alvertis, <strong>Z. Li</strong>, S. G. Louie, M. R. Filip, J. B. Neaton, and E. Kioupakis*",
+      "title": "Phonon screening of excitons in atomically thin semiconductors",
+      "venue": "Phys. Rev. Lett. <strong>133</strong>, 206901",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.133.206901"
+    },
+    {
+      "id": "32",
+      "n": 32,
+      "year": 2024,
+      "status": "published",
+      "selected": true,
+      "authors": "<strong>Z. Li</strong> and S. G. Louie*",
+      "title": "Two-gap superconductivity and the decisive role of rare-earth <em>d</em> electrons in infinite-layer nickelates",
+      "venue": "Phys. Rev. Lett. <strong>133</strong>, 126401",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.133.126401",
+      "note": "Editors’ Suggestion"
+    },
+    {
+      "id": "31",
+      "n": 31,
+      "year": 2024,
+      "status": "published",
+      "authors": "A. M. Alvertis, J. B. Haber, <strong>Z. Li</strong>, C. J. N. Coveney, S. G. Louie, M. R. Filip, and J. B. Neaton*",
+      "title": "Phonon screening and dissociation of excitons at finite temperatures from first principles",
+      "venue": "Proc. Natl. Acad. Sci. <strong>121</strong>, e2403434121",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2403434121"
+    },
+    {
+      "id": "30",
+      "n": 30,
+      "year": 2024,
+      "status": "published",
+      "authors": "H. Li, Z. Xiang, M. H. Naik, W. Kim, <strong>Z. Li</strong>, R. Sailus, R. Banerjee, T. Taniguchi, K. Watanabe, S. Tongay, A. Zettl, F. H. da Jornada, S. G. Louie*, M. F. Crommie*, and F. Wang*",
+      "title": "Imaging moiré excited states with photocurrent tunnelling microscopy",
+      "venue": "Nature Mater. <strong>23</strong>, 633",
+      "url": "https://www.nature.com/articles/s41563-023-01753-4"
+    },
+    {
+      "id": "29",
+      "n": 29,
+      "year": 2024,
+      "status": "published",
+      "authors": "<strong>Z. Li</strong>, G. Antonius, Y.-H. Chan, and S. G. Louie*",
+      "title": "Electron-phonon coupling from <em>GW</em> perturbation theory: Practical workflow combining BerkeleyGW, ABINIT, and EPW",
+      "venue": "Comput. Phys. Commun. <strong>295</strong>, 109003",
+      "url": "https://doi.org/10.1016/j.cpc.2023.109003"
+    },
+    {
+      "id": "28",
+      "n": 28,
+      "year": 2024,
+      "status": "published",
+      "authors": "H. Wang*, Y. Zhong, W. Jiang, S. Latini, S. Xia, T. Cui*, <strong>Z. Li</strong>, T. Low*, and F. Liu*",
+      "title": "Strain-Tunable Hyperbolic Exciton Polaritons in Monolayer Black Arsenic with Two Exciton Resonances",
+      "venue": "Nano Lett. <strong>24</strong>, 2057",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.3c04730"
+    },
+    {
+      "id": "27",
+      "n": 27,
+      "year": 2023,
+      "status": "published",
+      "authors": "C. Chen, W. Tang, X. Chen, Z. Kang, S. Ding, K. Scott, S. Wang, <strong>Z. Li</strong>, J. P. C. Ruff, M. Hashimoto, D.-H. Lu, C. Jozwiak, A. Bostwick, E. Rotenberg, E. H. Neto, R. J. Birgeneau, Y. Chen, S. G. Louie*, Y. Wang*, and Y. He*",
+      "title": "Anomalous excitonic phase diagram in band-gap-tuned Ta<sub>2</sub>Ni(Se,S)<sub>5</sub>",
+      "venue": "Nature Commun. <strong>14</strong>, 7512",
+      "url": "https://www.nature.com/articles/s41467-023-43365-1"
+    },
+    {
+      "id": "26",
+      "n": 26,
+      "year": 2023,
+      "status": "published",
+      "authors": "C. Chen, X. Chen, W. Tang, <strong>Z. Li</strong>, S. Wang, S. Ding, Z. Kang, C. Jozwiak, A. Bostwick, E. Rotenberg, M. Hashimoto, D. Lu, J. P. C. Ruff, S. G. Louie, R. J. Birgeneau, Y. Chen, Y. Wang*, and Y. He*",
+      "title": "Role of electron-phonon coupling in excitonic insulator candidate Ta<sub>2</sub>NiSe<sub>5</sub>",
+      "venue": "Phys. Rev. Research <strong>5</strong>, 043089",
+      "url": "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.043089"
+    },
+    {
+      "id": "25",
+      "n": 25,
+      "year": 2023,
+      "status": "published",
+      "authors": "J. Ruan, <strong>Z. Li</strong>, C. S. Ong, and S. G. Louie*",
+      "title": "Optically controlled single-valley exciton doublet states with tunable internal spin structures and spin magnetization generation",
+      "venue": "Proc. Natl. Acad. Sci. <strong>120</strong>, e2307611120",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2307611120"
+    },
+    {
+      "id": "24",
+      "n": 24,
+      "year": 2022,
+      "status": "published",
+      "authors": "M. H. Naik, E. C. Regan, Z. Zhang, Y. Chan, <strong>Z. Li</strong>, D. Wang, Y. Yoon, C. S. Ong, W. Zhao, S. Zhao, M. I. B. Utama, B. Gao, X. Wei, M. Sayyad, K. Yumigeta, K. Watanabe, T. Taniguchi, S. Tongay, F. H. da Jornada, F. Wang, and S. G. Louie*",
+      "title": "Intralayer charge-transfer moiré excitons in van der Waals superlattices",
+      "venue": "Nature <strong>609</strong>, 52",
+      "url": "https://www.nature.com/articles/s41586-022-04991-9"
+    },
+    {
+      "id": "23",
+      "n": 23,
+      "year": 2022,
+      "status": "published",
+      "authors": "Y. Lin, Y.-H. Chan, W. Lee, L.-S. Lu, <strong>Z. Li</strong>, W.-H. Chang, C.-K. Shih, R. A. Kaindl, S. G. Louie, and A. Lanzara*",
+      "title": "Exciton-driven renormalization of quasiparticle band structure in monolayer MoS<sub>2</sub>",
+      "venue": "Phys. Rev. B <strong>106</strong>, L081117",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.106.L081117"
+    },
+    {
+      "id": "22",
+      "n": 22,
+      "year": 2022,
+      "status": "published",
+      "authors": "F. Tang, <strong>Z. Li</strong>, C. Zhang, S. G. Louie*, R. Car*, D. Y. Qiu*, and X. Wu*",
+      "title": "Many-body effects in the X-ray absorption spectra of liquid water",
+      "venue": "Proc. Natl. Acad. Sci. <strong>119</strong>, e2201258119",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2201258119"
+    },
+    {
+      "id": "21",
+      "n": 21,
+      "year": 2022,
+      "status": "published",
+      "authors": "T. Chagas, O. A. Ashour, G. A. S. Ribeiro, W. S. Silva, <strong>Z. Li</strong>, S. G. Louie*, R. Magalhaes-Paniago*, and Y. Petroff*",
+      "title": "Multiple strong topological gaps and hexagonal warping in Bi<sub>4</sub>Te<sub>3</sub>",
+      "venue": "Phys. Rev. B <strong>105</strong>, L081409",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.105.L081409"
+    },
+    {
+      "id": "20",
+      "n": 20,
+      "year": 2022,
+      "status": "published",
+      "authors": "M. Wu, <strong>Z. Li</strong>, and S. G. Louie*",
+      "title": "Optical and magneto-optical properties of ferromagnetic monolayer CrBr<sub>3</sub>: A first-principles <em>GW</em> and <em>GW</em> plus Bethe-Salpeter equation study",
+      "venue": "Phys. Rev. Mater. <strong>6</strong>, 014008",
+      "url": "https://journals.aps.org/prmaterials/abstract/10.1103/PhysRevMaterials.6.014008"
+    },
+    {
+      "id": "19",
+      "n": 19,
+      "year": 2021,
+      "status": "published",
+      "selected": true,
+      "authors": "S. G. Louie*, Y.-H. Chan, F. H. da Jornada, <strong>Z. Li</strong>, and D. Y. Qiu",
+      "title": "Discovering and understanding materials through computation",
+      "venue": "Nature Materials <strong>20</strong>, 728",
+      "url": "https://www.nature.com/articles/s41563-021-01015-1",
+      "note": "Invited Perspective"
+    },
+    {
+      "id": "18",
+      "n": 18,
+      "year": 2021,
+      "status": "published",
+      "selected": true,
+      "authors": "<strong>Z. Li</strong>, M. Wu, Y.-H. Chan, and S. G. Louie*",
+      "title": "Unmasking the origin of kinks in the photoemission spectra of cuprate superconductors",
+      "venue": "Phys. Rev. Lett. <strong>126</strong>, 146401",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.126.146401",
+      "note": "Editors’ Suggestion",
+      "press": [
+        {
+          "label": "OLCF",
+          "url": "https://www.olcf.ornl.gov/2021/05/19/physicists-crack-the-code-to-signature-superconductor-kink-using-supercomputing/"
+        },
+        {
+          "label": "TACC",
+          "url": "https://www.tacc.utexas.edu/-/physicists-crack-the-code-to-signature-superconductor-kink-using-supercomputing"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "n": 17,
+      "year": 2020,
+      "status": "published",
+      "authors": "X. Jiang, C. Shi, <strong>Z. Li</strong>, S. Wang, Y. Wang, S. Yang, S. G. Louie, and X. Zhang*",
+      "title": "Direct observation of Klein tunneling in phononic crystals",
+      "venue": "Science <strong>370</strong>, 1447",
+      "url": "https://www.science.org/doi/abs/10.1126/science.abe2011"
+    },
+    {
+      "id": "16",
+      "n": 16,
+      "year": 2020,
+      "status": "published",
+      "selected": true,
+      "authors": "M. Del Ben, C. Yang, <strong>Z. Li</strong>, F. H. da Jornada, S. G. Louie, and J. Deslippe",
+      "title": "Accelerating large-scale excited-state <em>GW</em> calculations on leadership HPC systems",
+      "venue": "SC20: International Conference for High Performance Computing, Networking, Storage, and Analysis <strong>1</strong>, 36",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9355291",
+      "note": "Gordon Bell Prize finalist",
+      "press": [
+        {
+          "label": "OLCF",
+          "url": "https://www.olcf.ornl.gov/2020/11/10/four-teams-using-ornls-summit-supercomputer-named-finalists-in-2020-gordon-bell-prize/"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "n": 15,
+      "year": 2019,
+      "status": "published",
+      "authors": "E. Gaufrès*, F. Fossard, V. Gosselin, L. Sponza, F. Ducastelle, <strong>Z. Li</strong>, S. G. Louie, R. Martel, M. Côté, and A. Loiseau*",
+      "title": "Momentum-resolved dielectric response of free-standing mono-, bi-, and trilayer black phosphorus",
+      "venue": "Nano Lett. <strong>19</strong>, 8303",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.9b03928"
+    },
+    {
+      "id": "14",
+      "n": 14,
+      "year": 2019,
+      "status": "published",
+      "authors": "M. Wu, <strong>Z. Li</strong>, T. Cao, and S. G. Louie*",
+      "title": "Physical origin of giant excitonic and magneto-optical responses in two-dimensional ferromagnetic insulators",
+      "venue": "Nature Commun. <strong>10</strong>, 2371",
+      "url": "https://www.nature.com/articles/s41467-019-10325-7"
+    },
+    {
+      "id": "13",
+      "n": 13,
+      "year": 2019,
+      "status": "published",
+      "selected": true,
+      "authors": "<strong>Z. Li</strong>, G. Antonius, M. Wu, F. H. da Jornada, and S. G. Louie*",
+      "title": "Electron-phonon coupling from <em>ab initio</em> linear-response theory within the <em>GW</em> method: Correlation-enhanced interactions and superconductivity in Ba<sub>1−<em>x</em></sub>K<sub><em>x</em></sub>BiO<sub>3</sub>",
+      "venue": "Phys. Rev. Lett. <strong>122</strong>, 186402",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.186402"
+    },
+    {
+      "id": "12",
+      "n": 12,
+      "year": 2018,
+      "status": "published",
+      "authors": "<strong>Z. Li</strong>, T. Cao, and S. G. Louie*",
+      "title": "Two-dimensional ferromagnetism in few-layer van der Waals crystals: Renormalized spin-wave theory and calculations",
+      "venue": "J. Mag. Mag. Mat. <strong>463</strong>, 28",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304885318304402"
+    },
+    {
+      "id": "11",
+      "n": 11,
+      "year": 2017,
+      "status": "published",
+      "authors": "K. Gotlieb<sup>†</sup>, <strong>Z. Li</strong><sup>†</sup>, C.-Y. Lin, C. Jozwiak, J. H. Ryoo, C.-H. Park, Z. Hussain, S. G. Louie*, and A. Lanzara*",
+      "title": "Symmetry rules shaping spin-orbital textures in surface states",
+      "venue": "Phys. Rev. B <strong>95</strong>, 245142",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.95.245142"
+    },
+    {
+      "id": "10",
+      "n": 10,
+      "year": 2017,
+      "status": "published",
+      "selected": true,
+      "authors": "C. Gong<sup>†</sup>, L. Li<sup>†</sup>, <strong>Z. Li</strong><sup>†</sup>, H. Ji, A. Stern, Y. Xia, T. Cao, W. Bao, C. Wang, Y. Wang, Z. Q. Qiu, R. J. Cava, S. G. Louie*, J. Xia*, and X. Zhang*",
+      "title": "Discovery of intrinsic ferromagnetism in two-dimensional van der Waals crystals",
+      "venue": "Nature <strong>546</strong>, 265",
+      "url": "https://www.nature.com/articles/nature22060",
+      "press": [
+        {
+          "label": "Nature News",
+          "url": "https://www.nature.com/articles/546216a"
+        },
+        {
+          "label": "Physics Today",
+          "url": "https://physicstoday.scitation.org/doi/10.1063/PT.3.3613"
+        },
+        {
+          "label": "LBNL News",
+          "url": "https://newscenter.lbl.gov/2017/04/26/scientists-discover-atomically-layered-thin-magnet/"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "n": 9,
+      "year": 2017,
+      "status": "published",
+      "selected": true,
+      "authors": "<strong>Z. Li</strong>, T. Cao, M. Wu, and S. G. Louie*",
+      "title": "Generation of anisotropic massless Dirac fermions and asymmetric Klein tunneling in few-layer black phosphorus superlattices",
+      "venue": "Nano Lett. <strong>17</strong>, 2280",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.6b04942"
+    },
+    {
+      "id": "8",
+      "n": 8,
+      "year": 2017,
+      "status": "published",
+      "authors": "T. Helm, F. Flicker, R. Kealhofer, P. J. W. Moll, I. M. Hayes, N. P. Breznay, <strong>Z. Li</strong>, S. G. Louie, Q. R. Zhang, L. Balicas, J. E. Moore, and J. G. Analytis*",
+      "title": "Thermodynamic anomaly above the superconducting critical temperature in the quasi-one-dimensional superconductor Ta<sub>4</sub>Pd<sub>3</sub>Te<sub>16</sub>",
+      "venue": "Phys. Rev. B <strong>95</strong>, 075121",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.95.075121"
+    },
+    {
+      "id": "7",
+      "n": 7,
+      "year": 2016,
+      "status": "published",
+      "authors": "T. Pham, A. L. Gibb, <strong>Z. Li</strong>, S. M. Gilbert, C. Song, S. G. Louie, and A. Zettl*",
+      "title": "Formation and dynamics of electron-irradiation-induced defects in hexagonal boron nitride at elevated temperatures",
+      "venue": "Nano Lett. <strong>16</strong>, 7142",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.6b03442"
+    },
+    {
+      "id": "6",
+      "n": 6,
+      "year": 2016,
+      "status": "published",
+      "authors": "T. Cao, <strong>Z. Li</strong>, D. Y. Qiu, and S. G. Louie*",
+      "title": "Gate switchable transport and optical anisotropy in 90° twisted bilayer black phosphorus",
+      "venue": "Nano Lett. <strong>16</strong>, 5542",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.6b02084"
+    },
+    {
+      "id": "5",
+      "n": 5,
+      "year": 2015,
+      "status": "published",
+      "authors": "T. Cao, <strong>Z. Li</strong>, and S. G. Louie*",
+      "title": "Tunable magnetism and half-metallicity in hole-doped monolayer GaSe",
+      "venue": "Phys. Rev. Lett. <strong>114</strong>, 236602",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.236602"
+    },
+    {
+      "id": "4",
+      "n": 4,
+      "year": 2014,
+      "status": "published",
+      "authors": "<strong>Z. Li</strong><sup>†</sup>, Z.-M. Li<sup>†</sup>, H.-Y. Cao, J.-H. Yang, Q. Shu, Y.-Y. Zhang, H. J. Xiang*, and X. G. Gong*",
+      "title": "What are grain boundary structures in graphene?",
+      "venue": "Nanoscale <strong>6</strong>, 4309",
+      "url": "https://doi.org/10.1039/C3NR06823D"
+    },
+    {
+      "id": "3",
+      "n": 3,
+      "year": 2012,
+      "status": "published",
+      "authors": "<strong>Z. Li</strong>, M.-H. Whangbo, X. G. Gong*, and H. J. Xiang*",
+      "title": "Helicoidal magnetic structure and ferroelectric polarization in Cu<sub>3</sub>Nb<sub>2</sub>O<sub>8</sub>",
+      "venue": "Phys. Rev. B <strong>86</strong>, 174401",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.86.174401"
+    },
+    {
+      "id": "2",
+      "n": 2,
+      "year": 2012,
+      "status": "published",
+      "authors": "J.-H. Yang, <strong>Z. Li</strong>, X. Z. Lu, M.-H. Whangbo, S.-H. Wei, X. G. Gong*, and H. J. Xiang*",
+      "title": "Strong Dzyaloshinskii-Moriya interaction and origin of ferroelectricity in Cu<sub>2</sub>OSeO<sub>3</sub>",
+      "venue": "Phys. Rev. Lett. <strong>109</strong>, 107203",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.109.107203"
+    },
+    {
+      "id": "1",
+      "n": 1,
+      "year": 2012,
+      "status": "published",
+      "authors": "<strong>Z. Li</strong>, J. H. Yang, G. H. Chen, M.-H. Whangbo, H. J. Xiang*, and X. G. Gong*",
+      "title": "Strong single-ion anisotropy and anisotropic interactions of magnetic adatoms induced by topological surface states",
+      "venue": "Phys. Rev. B <strong>85</strong>, 054426",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.85.054426"
+    }
+  ],
+  "preprints": [
+    {
+      "id": "2607.15411",
+      "year": 2026,
+      "status": "submitted",
+      "selected": true,
+      "authors": "Z. Zheng, B. Zhang, J. Ruan, C.-E. Hsu, Z. Zhu, S. Pokawanvit, F. H. da Jornada, H.-C. Hsueh, T. Cao, M. Del Ben, Y.-H. Chan*, S. G. Louie*, and <strong>Z. Li</strong>*",
+      "title": "<em>Ab initio</em> time-dependent <em>GW</em> approach for nonequilibrium exciton-phonon coupled dynamics across momentum space",
+      "venue": "arXiv:2607.15411",
+      "url": "https://arxiv.org/abs/2607.15411"
+    },
+    {
+      "id": "2607.12783",
+      "year": 2026,
+      "status": "submitted",
+      "authors": "Y.-H. Chan, <strong>Z. Li</strong>, and S. G. Louie",
+      "title": "Photogeneration and signatures of coherent phonons in time-resolved photoemission spectroscopy: First-principles time-dependent adiabatic <em>GW</em> approach",
+      "venue": "arXiv:2607.12783",
+      "url": "https://arxiv.org/abs/2607.12783"
+    },
+    {
+      "id": "2606.25071",
+      "year": 2026,
+      "status": "submitted",
+      "authors": "H. Yao, Q. Li, C.-E. Hsu, T. Taniguchi, K. Watanabe, H.-C. Hsueh, <strong>Z. Li</strong>, and A. Y. Joe",
+      "title": "Layer-tunable Hubbard bands probed via moiré excitons in MoSe<sub>2</sub>/WS<sub>2</sub> heterostructures",
+      "venue": "arXiv:2606.25071",
+      "url": "https://arxiv.org/abs/2606.25071"
+    },
+    {
+      "id": "2501.17230",
+      "year": 2025,
+      "status": "submitted",
+      "authors": "C. J. N. Coveney, N. M. Tubman*, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
+      "title": "Phonon-mediated electron attraction in SrTiO<sub>3</sub> via the generalized Fröhlich and deformation potential mechanisms",
+      "venue": "arXiv:2501.17230",
+      "url": "https://arxiv.org/abs/2501.17230"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "date": "2024-01-01",
+    "title": "Li Group awarded DOE INCITE allocation on Frontier",
+    "body": "<p>Our group, jointly with Dr. Mauro Del Ben (LBNL), is awarded a DOE INCITE allocation to access the Frontier supercomputer at the Oak Ridge Leadership Computing Facility (OLCF). This award enables exascale many-body perturbation theory and electron–phonon coupling research in the group.</p>",
+    "link": { "label": "DOE INCITE fact sheets", "url": "https://doeleadershipcomputing.org/wp-content/uploads/sites/123/2024/05/2024INCITEFactSheets.pdf" }
+  },
+  {
+    "date": "2023-03-14",
+    "title": "Li Group awarded TACC Pathways computation allocation on Frontera",
+    "image": "/img/news/tacc-frontera.jpg",
+    "body": "<p>Our group receives a TACC Pathways computation allocation on the supercomputer Frontera. This computation allocation will support our research in excited states and electron–phonon coupling in quantum materials.</p>"
+  },
+  {
+    "date": "2023-01-01",
+    "title": "Li Research Group is established!",
+    "body": "<p>Beginning January 1, 2023, the Li Research Group is formally established in the Mork Family Department of Chemical Engineering and Materials Science, Viterbi School of Engineering, University of Southern California. Check out our research and openings.</p>"
+  }
+]
