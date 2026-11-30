@@ -22,7 +22,7 @@
 
   --maxw: 1120px;
   --gutter: clamp(16px, 4vw, 36px);
-  --header-h: 64px;
+  --header-h: 108px;
   --radius: 10px;
   color-scheme: light;
 }
@@ -71,10 +71,11 @@ sub, sup { line-height: 0; }
   border-bottom: 1px solid transparent; transition: border-color .2s;
 }
 .site-header.scrolled { border-bottom-color: var(--line); }
-.site-header .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; white-space: nowrap; }
-.brand b { font: 600 21px/1 var(--serif); letter-spacing: -0.01em; }
-.brand span { font-size: 13px; color: var(--faint); }
+.site-header .wrap { height: 100%; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 12px; }
+.brand { display: flex; align-items: baseline; gap: 12px; text-decoration: none; white-space: nowrap; }
+.brand b { font: 600 26px/1 var(--serif); letter-spacing: -0.01em; }
+.brand .aff { font: 500 18px/1 var(--serif); color: var(--muted); display: inline-flex; align-items: baseline; gap: 12px; }
+.brand .aff i { font-style: normal; font-weight: 400; color: var(--line); }
 .brand:hover { color: inherit; }
 
 .nav { display: flex; align-items: center; gap: 24px; }
@@ -86,9 +87,13 @@ sub, sup { line-height: 0; }
 .nav-toggle svg { width: 22px; height: 22px; }
 
 @media (max-width: 860px) {
-  :root { --header-h: 56px; }
+  :root { --header-h: 60px; }
+  .site-header .wrap { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; }
   .nav-toggle { display: block; }
-  .brand span { display: none; }
+  .brand { flex-direction: column; align-items: flex-start; gap: 5px; min-width: 0; }
+  .brand b { font-size: 21px; }
+  .brand .aff { font: 400 12px/1 var(--sans); color: var(--faint); }
+  .brand .aff i, .brand .aff.school { display: none; }
   .nav {
     position: fixed; top: var(--header-h); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
     background: var(--bg); border-bottom: 1px solid var(--line); padding: 4px var(--gutter) 14px;

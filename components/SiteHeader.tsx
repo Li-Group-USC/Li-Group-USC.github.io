@@ -24,9 +24,10 @@ export default function SiteHeader() {
   return (
     <header className={`site-header${scrolled ? " scrolled" : ""}`}>
       <div className="wrap">
-        <Link href="/" className="brand" aria-label="Li Research Group, home">
+        <Link href="/" className="brand" aria-label="Li Research Group, Viterbi School of Engineering, University of Southern California, home">
           <b>Li Group</b>
-          <span>USC Viterbi</span>
+          <span className="aff school"><i aria-hidden="true">|</i>Viterbi School of Engineering</span>
+          <span className="aff univ"><i aria-hidden="true">|</i>University of Southern California</span>
         </Link>
 
         <button className="nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((o) => !o)}>
