@@ -1,5 +1,5 @@
 {
-  "source": "Z. Li CV (November 30, 2026) for order, SELECTED tags, press links and corresponding authors (underlined in CV); journal metadata checked against Crossref, preprints against arXiv. Papers and preprints share one numbered list in CV order; CV entries without a journal reference or arXiv number are not listed, so numbers above 50 run below the CV's.",
+  "source": "Z. Li CV (November 30, 2026) for order, SELECTED tags, press links and corresponding authors (underlined in CV); journal metadata checked against Crossref, preprints against arXiv. Papers and preprints share one numbered list: published papers in CV order, preprints strictly by arXiv number; CV entries without a journal reference or arXiv number are not listed, so numbers above 50 run below the CV's.",
   "scholar": "https://scholar.google.com/citations?user=H71dVrcAAAAJ&hl=en",
   "items": [
     {
@@ -638,8 +638,18 @@
       "url": "https://arxiv.org/abs/2610.20779"
     },
     {
-      "id": "2607.15411",
+      "id": "2609.34536",
       "n": 55,
+      "year": 2026,
+      "status": "submitted",
+      "authors": "A. Khandelwal, B. Zhang, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
+      "title": "Magneto-optical Kerr spectroscopy of exciton Rydberg states in a magnetic van der Waals heterostructure",
+      "venue": "arXiv:2609.34536",
+      "url": "https://arxiv.org/abs/2609.34536"
+    },
+    {
+      "id": "2607.15411",
+      "n": 53,
       "year": 2026,
       "status": "submitted",
       "selected": true,
@@ -650,23 +660,13 @@
     },
     {
       "id": "2607.12783",
-      "n": 53,
+      "n": 52,
       "year": 2026,
       "status": "submitted",
       "authors": "Y.-H. Chan, <strong>Z. Li</strong>, and S. G. Louie",
       "title": "Photogeneration and signatures of coherent phonons in time-resolved photoemission spectroscopy: First-principles time-dependent adiabatic <em>GW</em> approach",
       "venue": "arXiv:2607.12783",
       "url": "https://arxiv.org/abs/2607.12783"
-    },
-    {
-      "id": "2609.34536",
-      "n": 52,
-      "year": 2026,
-      "status": "submitted",
-      "authors": "A. Khandelwal, B. Zhang, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
-      "title": "Magneto-optical Kerr spectroscopy of exciton Rydberg states in a magnetic van der Waals heterostructure",
-      "venue": "arXiv:2609.34536",
-      "url": "https://arxiv.org/abs/2609.34536"
     },
     {
       "id": "2606.25071",
