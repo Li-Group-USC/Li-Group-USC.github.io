@@ -1,20 +1,20 @@
 /* Li Research Group — site styles
-   Serif headings (Source Serif 4) over a sans body (Inter), warm paper background,
+   Serif headings (Source Serif 4) over a sans body (Inter), pale indigo background,
    white cards with hairline borders, cardinal used for small accents only.
    Light by default; the footer toggle can pin <html data-theme="dark">. */
 
 :root {
-  --bg: #f9f7f3;
+  --bg: #f4f5fb;
   --surface: #ffffff;
-  --sunken: #f1eee8;
-  --text: #1d1b18;
-  --muted: #625d55;
-  --faint: #9a948a;
-  --line: #e5e0d6;
+  --sunken: #eaecf6;
+  --text: #191b24;
+  --muted: #565a6b;
+  --faint: #8d92a6;
+  --line: #dcdfee;
   --accent: #990000; /* USC cardinal */
   --accent-soft: #f4e9e6;
   --gold: #9c7a1c;
-  --shadow: 0 1px 2px rgb(40 30 20 / .05), 0 6px 18px -10px rgb(40 30 20 / .18);
+  --shadow: 0 1px 2px rgb(30 34 70 / .05), 0 6px 18px -10px rgb(30 34 70 / .18);
 
   --serif: var(--font-serif), "Iowan Old Style", Georgia, serif;
   --sans: var(--font-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -181,9 +181,6 @@ sub, sup { line-height: 0; }
 .news-list time { font-size: 13px; color: var(--faint); padding-top: 1px; font-variant-numeric: tabular-nums; }
 .news-list a { text-decoration: none; font-weight: 500; }
 
-.join-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; padding: clamp(22px, 3vw, 32px); background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); }
-.join-band h2 { font-size: clamp(22px, 2.4vw, 28px); }
-.join-band p { color: var(--muted); margin: 6px 0 0; max-width: 620px; }
 
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 40px; padding: 0 18px; border-radius: 8px; background: var(--text); color: var(--bg); text-decoration: none; font: 500 14.5px var(--sans); border: 1px solid var(--text); cursor: pointer; white-space: nowrap; transition: background .15s, border-color .15s; }

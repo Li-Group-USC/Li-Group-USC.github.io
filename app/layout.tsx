@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "The Li Research Group at USC develops and applies first-principles many-body methods to excited-state phenomena in quantum materials.",
 };
 
-export const viewport: Viewport = { themeColor: "#f9f7f3" };
+export const viewport: Viewport = { themeColor: "#f4f5fb" };
 
 // Light is the default. A dark theme is applied only if the visitor chose it (footer toggle).
 const themeScript = `try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}`;

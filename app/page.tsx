@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Carousel from "@/components/Carousel";
 import PubItem from "@/components/PubItem";
-import { asset, formatDate, news, photos, publications, research, site } from "@/lib/data";
+import { asset, formatDate, news, photos, publications, research } from "@/lib/data";
 
 export default function Home() {
   const selected = publications.filter((p) => p.selected).slice(0, 4);
@@ -72,17 +72,6 @@ export default function Home() {
               <PubItem key={p.id} pub={p} showNumber={false} />
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className="join-band">
-        <div>
-          <h2>Join the group</h2>
-          <p>We are looking for Ph.D. students, postdocs, and undergraduate researchers interested in theoretical and computational quantum materials.</p>
-        </div>
-        <div className="link-row">
-          <Link className="btn" href="/join">Openings</Link>
-          <a className="btn ghost" href={`mailto:${site.email}`}>Email Prof. Li</a>
         </div>
       </section>
     </div>
