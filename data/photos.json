@@ -1,17 +1,17 @@
 [
-  {"file": "group_campus_fall2026.jpg", "caption": "The group at USC", "when": "Fall 2026", "position": "50% 6%"},
-  {"file": "griffith_observatory_fall2026.jpg", "caption": "Group trip to Griffith Observatory", "when": "Fall 2026", "position": "50% 42%"},
+  {"file": "group_campus_fall2026.jpg", "caption": "The group at USC", "when": "Fall 2026", "position": "50% 25%"},
+  {"file": "griffith_observatory_fall2026.jpg", "caption": "Group trip to Griffith Observatory", "when": "Fall 2026", "fit": "contain"},
   {"file": "griffith_view_fall2026.jpg", "caption": "The group at Griffith Observatory, overlooking Los Angeles", "when": "Fall 2026"},
   {"file": "hotpot_fall2026.jpg", "caption": "Group hot pot dinner", "when": "Fall 2026"},
   {"file": "home_group_fall2026.jpg", "caption": "The group on campus", "when": "Fall 2026"},
   {"file": "lunch_fall2026.jpg", "caption": "Group lunch at USC", "when": "Fall 2026"},
   {"file": "hike_fall2024.jpg", "caption": "Group hike to the Hollywood sign", "when": "Fall 2024"},
   {"file": "group_summer2024.jpg", "caption": "Li Group with summer undergraduate and high-school students", "when": "Summer 2024"},
-  {"file": "lunch_summer2024.jpg", "caption": "Group lunch", "when": "Summer 2024"},
+  {"file": "lunch_summer2024.jpg", "caption": "Group lunch", "when": "Summer 2024", "fit": "contain"},
   {"file": "aquarium_summer2024.jpg", "caption": "Group trip to the Aquarium of the Pacific", "when": "Summer 2024"},
-  {"file": "epw_school_2024.jpg", "caption": "Group members at UT Austin attending the EPW summer school", "when": "Summer 2024"},
+  {"file": "epw_school_2024.jpg", "caption": "Group members at UT Austin attending the EPW summer school", "when": "Summer 2024", "fit": "contain"},
   {"file": "you_award_2024.jpg", "caption": "Dr. You receiving an award", "when": "Spring 2024"},
-  {"file": "huntington1_2024.jpg", "caption": "Group trip to The Huntington", "when": "Spring 2024"},
+  {"file": "huntington1_2024.jpg", "caption": "Group trip to The Huntington", "when": "Spring 2024", "fit": "contain"},
   {"file": "huntington2_2024.jpg", "caption": "Group members with friends at The Huntington", "when": "Spring 2024"},
   {"file": "huntington3_2024.jpg", "caption": "Group members at The Huntington", "when": "Spring 2024"}
 ]

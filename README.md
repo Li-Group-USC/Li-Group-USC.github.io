@@ -24,7 +24,7 @@ Everything on the public pages comes from JSON in `data/`. Edit, save, and the d
 | `data/publications.json` | `items` = published (numbered, newest highest), `preprints` = submitted. Inline HTML allowed (`<sub>`, `<em>`; `<strong>` only around Z. Li); `*` after a name marks a corresponding author. Optional `selected`, `note`, `press` |
 | `data/research.json` | Research intro and the three areas; `pubs` lists publication `id`s to show under each area |
 | `data/news.json` | News posts (`date` as `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when the day or month is not known; each `date` must be unique) |
-| `data/photos.json` | Home-page carousel and Photos page (files in `public/img/photos/`, thumbnails in `public/img/photos/thumbs/`). The first entry is the home-page photo; optional `position` sets the carousel crop |
+| `data/photos.json` | Home-page carousel and Photos page (files in `public/img/photos/`, thumbnails in `public/img/photos/thumbs/`). The first entry is the home-page photo; optional `position` sets the carousel crop, and `fit: "contain"` shows a photo uncropped with blank margins |
 
 Images live in `public/img/`. Keep photos ≤ 1800 px on the long side, and add a ~900 px copy in `thumbs/` for the gallery.
 

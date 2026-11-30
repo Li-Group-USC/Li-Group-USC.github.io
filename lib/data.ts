@@ -52,8 +52,11 @@ export type ResearchArea = {
 };
 
 export type NewsItem = { date: string; title: string; body: string; image?: string; link?: { label: string; url: string } };
-/** `position` is an optional CSS object-position for the home-page carousel crop, e.g. "50% 20%". */
-export type Photo = { file: string; caption: string; when: string; position?: string };
+/**
+ * Home-page carousel options: `position` is a CSS object-position for the crop, e.g. "50% 20%";
+ * `fit: "contain"` shows the whole photo with blank margins instead of cropping (use for portrait photos).
+ */
+export type Photo = { file: string; caption: string; when: string; position?: string; fit?: "contain" };
 
 export const site: Site = siteJson;
 export const people: People = peopleJson;
@@ -61,7 +64,7 @@ export const publications = [...pubsJson.items].sort((a, b) => b.n - a.n) as Pub
 export const preprints = [...pubsJson.preprints].sort((a, b) => b.year - a.year) as Publication[];
 export const research: { intro: string; areas: ResearchArea[] } = researchJson;
 export const news: NewsItem[] = [...newsJson].sort((a, b) => b.date.localeCompare(a.date));
-export const photos: Photo[] = photosJson;
+export const photos = photosJson as Photo[];
 
 export const pubById = (id: string) => publications.find((p) => p.id === id) ?? preprints.find((p) => p.id === id);
 

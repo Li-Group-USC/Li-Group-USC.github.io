@@ -62,7 +62,7 @@ export default function Carousel({ photos }: { photos: Photo[] }) {
           loaded.has(k) ? (
             <img
               key={p.file}
-              className={k === i ? "on" : undefined}
+              className={[k === i ? "on" : "", p.fit === "contain" ? "fit" : ""].join(" ").trim() || undefined}
               style={p.position ? { objectPosition: p.position } : undefined}
               src={asset(`/img/photos/${p.file}`)}
               srcSet={`${asset(`/img/photos/thumbs/${p.file}`)} 900w, ${asset(`/img/photos/${p.file}`)} 1800w`}
