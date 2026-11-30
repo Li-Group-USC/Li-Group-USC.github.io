@@ -34,7 +34,7 @@ export type People = {
  */
 export type Publication = {
   id: string;
-  n?: number; // published papers are numbered; preprints are not
+  n?: number; // position in the combined list of papers and preprints (CV order)
   year: number;
   status: "published" | "in press" | "submitted";
   selected?: boolean;
@@ -61,7 +61,7 @@ export type Photo = { file: string; caption: string; when: string; position?: st
 export const site: Site = siteJson;
 export const people: People = peopleJson;
 export const publications = [...pubsJson.items].sort((a, b) => b.n - a.n) as Publication[];
-export const preprints = [...pubsJson.preprints].sort((a, b) => b.year - a.year) as Publication[];
+export const preprints = [...pubsJson.preprints].sort((a, b) => b.n - a.n) as Publication[];
 export const research: { intro: string; areas: ResearchArea[] } = researchJson;
 export const news: NewsItem[] = [...newsJson].sort((a, b) => b.date.localeCompare(a.date));
 export const photos = photosJson as Photo[];

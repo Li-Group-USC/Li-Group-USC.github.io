@@ -52,10 +52,9 @@ Claude artifact (images go up alongside it as files).
 ## Content notes (for review)
 
 **Publications** (`data/publications.json`, 52 papers + 7 preprints)
-- Source: Zhenglu Li's CV (November 30, 2026). Published papers are numbered in CV order; because the CV also numbers
-  preprints, numbers above 45 differ from the CV's (site #46–#52 = CV #46–#49, #56, #59, #60).
-- Preprints list only CV entries with an arXiv number. CV entries that are "submitted" with no arXiv number
-  (CV #51, #54) are left out until they are public.
+- Source: Zhenglu Li's CV (November 30, 2026). Papers and preprints share one list, numbered 1–59 in CV order
+  (`n` in both `items` and `preprints`). CV entries that are "submitted" with no arXiv number (CV #51, #54) are
+  left out until they are public, so site numbers above 50 run one or two below the CV's (site #59 = CV #61).
 - Journal citations were checked against Crossref and preprints against arXiv. Where the published record is newer
   than the CV it is used: #48 (Commun. Mater.) and #49 (Nature Commun. **17**, 9752) are listed as published.
 - Corresponding authors (`*`) come from the CV's underlines; papers with no underline carry no `*`.

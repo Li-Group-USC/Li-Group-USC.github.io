@@ -1,10 +1,10 @@
 {
-  "source": "Z. Li CV (November 30, 2026) for numbering, SELECTED tags, press links and corresponding authors (underlined in CV); journal metadata checked against Crossref, preprints against arXiv. Published papers are numbered in CV order; CV entries without a journal reference or arXiv number are not listed.",
+  "source": "Z. Li CV (November 30, 2026) for order, SELECTED tags, press links and corresponding authors (underlined in CV); journal metadata checked against Crossref, preprints against arXiv. Papers and preprints share one numbered list in CV order; CV entries without a journal reference or arXiv number are not listed, so numbers above 50 run below the CV's.",
   "scholar": "https://scholar.google.com/citations?user=H71dVrcAAAAJ&hl=en",
   "items": [
     {
-      "id": "52",
-      "n": 52,
+      "id": "58",
+      "n": 58,
       "year": 2026,
       "status": "published",
       "authors": "J. Zhou, B. Zhou, C.-E. Hsu, K. Pettersen, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, <strong>Z. Li</strong>, Y. Huang, and X. Duan*",
@@ -13,8 +13,8 @@
       "url": "https://doi.org/10.1038/s41557-026-02241-3"
     },
     {
-      "id": "51",
-      "n": 51,
+      "id": "57",
+      "n": 57,
       "year": 2026,
       "status": "published",
       "selected": true,
@@ -24,8 +24,8 @@
       "url": "https://doi.org/10.1103/2r8c-qw21"
     },
     {
-      "id": "50",
-      "n": 50,
+      "id": "54",
+      "n": 54,
       "year": 2026,
       "status": "published",
       "authors": "K. Zhang, M.-R. Cai, T. Bhagde, L. Lam, B. Zhang, C.-E. Hsu, Z. Zhu, M. Iwai, S. Takahashi, Q. Li, S.-J. Yang, <strong>Z. Li</strong>, and G. R. Fleming*",
@@ -618,6 +618,7 @@
   "preprints": [
     {
       "id": "2611.34900",
+      "n": 59,
       "year": 2026,
       "status": "submitted",
       "selected": true,
@@ -628,6 +629,7 @@
     },
     {
       "id": "2610.20779",
+      "n": 56,
       "year": 2026,
       "status": "submitted",
       "authors": "B. Zhang, B. Lee, Z. Zhu, C.-E. Hsu, Z. Zheng, H.-C. Hsueh, Y. W. Choi, M. Del Ben, and <strong>Z. Li</strong>*",
@@ -636,16 +638,8 @@
       "url": "https://arxiv.org/abs/2610.20779"
     },
     {
-      "id": "2609.34536",
-      "year": 2026,
-      "status": "submitted",
-      "authors": "A. Khandelwal, B. Zhang, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
-      "title": "Magneto-optical Kerr spectroscopy of exciton Rydberg states in a magnetic van der Waals heterostructure",
-      "venue": "arXiv:2609.34536",
-      "url": "https://arxiv.org/abs/2609.34536"
-    },
-    {
       "id": "2607.15411",
+      "n": 55,
       "year": 2026,
       "status": "submitted",
       "selected": true,
@@ -656,6 +650,7 @@
     },
     {
       "id": "2607.12783",
+      "n": 53,
       "year": 2026,
       "status": "submitted",
       "authors": "Y.-H. Chan, <strong>Z. Li</strong>, and S. G. Louie",
@@ -664,7 +659,18 @@
       "url": "https://arxiv.org/abs/2607.12783"
     },
     {
+      "id": "2609.34536",
+      "n": 52,
+      "year": 2026,
+      "status": "submitted",
+      "authors": "A. Khandelwal, B. Zhang, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
+      "title": "Magneto-optical Kerr spectroscopy of exciton Rydberg states in a magnetic van der Waals heterostructure",
+      "venue": "arXiv:2609.34536",
+      "url": "https://arxiv.org/abs/2609.34536"
+    },
+    {
       "id": "2606.25071",
+      "n": 51,
       "year": 2026,
       "status": "submitted",
       "authors": "H. Yao, Q. Li, C.-E. Hsu, T. Taniguchi, K. Watanabe, H.-C. Hsueh, <strong>Z. Li</strong>, and A. Y. Joe",
@@ -674,6 +680,7 @@
     },
     {
       "id": "2501.17230",
+      "n": 50,
       "year": 2025,
       "status": "submitted",
       "authors": "C. J. N. Coveney, N. M. Tubman*, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",

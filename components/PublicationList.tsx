@@ -11,8 +11,8 @@ export default function PublicationList({ pubs, preprints }: { pubs: Publication
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
 
-  // One list, grouped by year. Within a year: numbered papers (newest first), then submitted work.
-  const all = useMemo(() => [...pubs, ...preprints], [pubs, preprints]);
+  // One list of papers and preprints, newest first by number, grouped by year.
+  const all = useMemo(() => [...pubs, ...preprints].sort((a, b) => (b.n ?? 0) - (a.n ?? 0)), [pubs, preprints]);
 
   const recentYears = useMemo(
     () => [...new Set(all.map((p) => p.year))].sort((a, b) => b - a).filter((y) => y >= 2022),
