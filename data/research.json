@@ -28,12 +28,12 @@
       "id": "tdgw",
       "title": "Nonequilibrium exciton dynamics with electronic and vibrational coherence",
       "short": "Nonequilibrium exciton dynamics",
-      "summary": "We are developing an <em>ab initio</em> approach that combines time-dependent <em>GW</em> with coherent phonons, including exciton–phonon and exciton–exciton scattering out of equilibrium.",
+      "summary": "We are developing an <em>ab initio</em> approach that combines time-dependent <em>GW</em> with coherent phonons, including exciton–phonon and electron–hole scattering out of equilibrium.",
       "image": "/img/research/tdagw-ph-dynamics.png",
       "alt": "Simulated time-resolved photoemission of monolayer WSe2 with phonons, showing excitonic signals at the K and Q valleys below the conduction bands",
       "body": [
         "After light shines on molecules and semiconductors, excitons can form, migrate, and dissociate. This quantum nonequilibrium process often involves phonons and vibrations as critical components. While ultrafast spectroscopy now provides a meticulous look into excited-state dynamics on the femtosecond timescale, the <em>ab initio</em> computation of quantum dynamics is still in its infancy.",
-        "The time-dependent <em>GW</em> (TD-<em>GW</em>) approach naturally describes nonequilibrium dynamics of excited states. Our group is developing a new <em>ab initio</em> computational approach that combines TD-<em>GW</em> with coherent phonons, incorporating full scattering channels including exciton–phonon coupling and exciton–exciton coupling out of equilibrium. This approach allows us to study nonequilibrium quantum phenomena, for example exciton dynamics in photosynthetic molecules and 2D materials.",
+        "The time-dependent <em>GW</em> (TD-<em>GW</em>) approach naturally describes nonequilibrium dynamics of excited states. Our group is developing a new <em>ab initio</em> computational approach that combines TD-<em>GW</em> with coherent phonons, incorporating full scattering channels including exciton–phonon coupling and electron–hole coupling out of equilibrium. This approach allows us to study nonequilibrium quantum phenomena, for example exciton dynamics in photosynthetic molecules and 2D materials.",
         "Our recent work establishes an <em>ab initio</em> time-dependent <em>GW</em> approach for nonequilibrium exciton–phonon coupled dynamics across momentum space and, with collaborators, identifies signatures of coherent phonons in time-resolved photoemission spectroscopy."
       ],
       "pubs": [
