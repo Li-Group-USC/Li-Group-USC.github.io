@@ -6,8 +6,8 @@
       "title": "<em>GW</em> perturbation theory and correlation-enhanced electron–phonon coupling",
       "short": "Correlation-enhanced electron–phonon coupling",
       "summary": "We develop <em>GW</em> perturbation theory (<em>GW</em>PT) to study electron–phonon coupling at the many-electron level in materials with strong correlation effects.",
-      "image": "/img/research/gwpt-kink.jpg",
-      "alt": "Layered cuprate crystal structure beside a computed photoemission spectrum showing a kink",
+      "image": "/img/research/gwpt-kagome-kinks.png",
+      "alt": "Computed photoemission spectral functions of the kagome superconductor CsV3Sb5 showing electron–phonon kinks in two bands",
       "body": [
         "Electron–phonon coupling is a key concept in condensed matter physics and materials physics. It plays a dominant role in important phenomena such as phonon-mediated superconductivity, electrical and thermal transport, quasiparticle energy renormalization, charge-density waves, and vibrational features in optical spectra.",
         "We develop and utilize advanced <em>GW</em> perturbation theory (<em>GW</em>PT) to study electron–phonon coupling at the many-electron level in materials with strong correlation effects. In particular, we have revealed strong correlation-enhanced electron–phonon coupling in barium bismuthate and cuprate oxide superconductors. We are particularly interested in many-electron correlation effects in the electronic structure and electron–phonon coupling of novel superconductors, including the cuprate, iron-based, and nickelate superconductors.",
@@ -29,8 +29,8 @@
       "title": "Nonequilibrium exciton dynamics with electronic and vibrational coherence",
       "short": "Nonequilibrium exciton dynamics",
       "summary": "We are developing an <em>ab initio</em> approach that combines time-dependent <em>GW</em> with coherent phonons, including exciton–phonon and exciton–exciton scattering out of equilibrium.",
-      "image": "/img/research/tdgw-phonon.jpg",
-      "alt": "Schematic of light creating excitons that couple to lattice vibrations",
+      "image": "/img/research/tdagw-ph-dynamics.png",
+      "alt": "Simulated time-resolved photoemission of monolayer WSe2 with phonons, showing excitonic signals at the K and Q valleys below the conduction bands",
       "body": [
         "After light shines on molecules and semiconductors, excitons can form, migrate, and dissociate. This quantum nonequilibrium process often involves phonons and vibrations as critical components. While ultrafast spectroscopy now provides a meticulous look into excited-state dynamics on the femtosecond timescale, the <em>ab initio</em> computation of quantum dynamics is still in its infancy.",
         "The time-dependent <em>GW</em> (TD-<em>GW</em>) approach naturally describes nonequilibrium dynamics of excited states. Our group is developing a new <em>ab initio</em> computational approach that combines TD-<em>GW</em> with coherent phonons, incorporating full scattering channels including exciton–phonon coupling and exciton–exciton coupling out of equilibrium. This approach allows us to study nonequilibrium quantum phenomena, for example exciton dynamics in photosynthetic molecules and 2D materials.",
@@ -48,8 +48,8 @@
       "title": "Understanding and control of quantum excitations in two-dimensional materials",
       "short": "Quantum excitations in 2D materials",
       "summary": "We study electronic, magnetic, and optical properties of atomically thin materials, and propose new principles to design and control their quantum excitations.",
-      "image": "/img/research/2d-materials.png",
-      "alt": "Light interacting with a magnetic two-dimensional crystal",
+      "image": "/img/research/wce-exciton-density.png",
+      "alt": "Real-space hole and electron densities of a Wigner crystalline exciton in a moiré superlattice",
       "body": [
         "Atomically thin two-dimensional (2D) materials provide a perfect platform to investigate, engineer, and control quantum excitations. Confinement in dimensionality generally reduces electron screening and thus significantly enhances many-body correlation effects, while at the same time creating endless possibilities for fabricating new structures by stacking and twisting.",
         "Our group is particularly interested in understanding intriguing electronic, magnetic, and optical properties of 2D materials via advanced many-body theoretical and computational approaches. We aim to propose new design and control principles for utilizing these quantum excitations in 2D materials and nanodevices.",
