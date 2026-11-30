@@ -23,8 +23,8 @@ Everything on the public pages comes from JSON in `data/`. Edit, save, and the d
 | `data/people.json` | PI, current members (grouped for ordering), alumni |
 | `data/publications.json` | `items` = published (numbered, newest highest), `preprints` = submitted. Inline HTML allowed (`<sub>`, `<em>`; `<strong>` only around Z. Li); `*` after a name marks a corresponding author. Optional `selected`, `note`, `press` |
 | `data/research.json` | Research intro and the three areas; `pubs` lists publication `id`s to show under each area |
-| `data/news.json` | News posts (`date` as `YYYY-MM-DD`) |
-| `data/photos.json` | Home-page carousel and Photos page (files in `public/img/photos/`, thumbnails in `public/img/photos/thumbs/`) |
+| `data/news.json` | News posts (`date` as `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when the day or month is not known; each `date` must be unique) |
+| `data/photos.json` | Home-page carousel and Photos page (files in `public/img/photos/`, thumbnails in `public/img/photos/thumbs/`). The first entry is the home-page photo; optional `position` sets the carousel crop |
 
 Images live in `public/img/`. Keep photos ≤ 1800 px on the long side, and add a ~900 px copy in `thumbs/` for the gallery.
 
@@ -51,16 +51,17 @@ Claude artifact (images go up alongside it as files).
 
 ## Content notes (for review)
 
-**Publications** (`data/publications.json`, 52 papers + 4 preprints)
-- Sources: Zhenglu Li's CV (May 20, 2026) for papers 1–46; Google Scholar for anything newer. Every journal citation (title,
-  authors, volume, pages, year) was checked against Crossref; preprints against arXiv.
-- Corresponding authors (`*`) come from the CV's underlines. For papers newer than the CV they come from the publisher's
-  "Correspondence to" (Nature-family journals). Papers with no underline in the CV (e.g. #16, SC20) carry no `*`.
-  The two new arXiv preprints not on the CV (2607.12783, 2606.25071) carry no `*`.
+**Publications** (`data/publications.json`, 52 papers + 7 preprints)
+- Source: Zhenglu Li's CV (November 30, 2026). Published papers are numbered in CV order; because the CV also numbers
+  preprints, numbers above 45 differ from the CV's (site #46–#52 = CV #46–#49, #56, #59, #60).
+- Preprints list only CV entries with an arXiv number. CV entries that are "submitted" with no arXiv number
+  (CV #51, #54) are left out until they are public.
+- Journal citations were checked against Crossref and preprints against arXiv. Where the published record is newer
+  than the CV it is used: #48 (Commun. Mater.) and #49 (Nature Commun. **17**, 9752) are listed as published.
+- Corresponding authors (`*`) come from the CV's underlines; papers with no underline carry no `*`.
 - Corrections relative to the CV: #25, #26, #30, #32 and #41 use the published titles; #26 has the published 18-author list
   (the CV omits S. Ding and Z. Kang). The arXiv record of the TDaGW preprint lists H.-C. Hsueh before T. Cao.
-- Now published since the CV: #45, #46, and new #47–#52 (numbered by publication date after the CV's #46).
-  Nature Chem. (#51) and Commun. Mater. (#48) are online-first, with no volume yet.
+- `press` links and `note`s (Editors' Suggestion, Gordon Bell finalist) follow the CV's "News:" lines.
 - Excluded: arXiv:2503.04334 (on Scholar, but Zhenglu Li is not an author), and Agents' Last Exam (removed on request).
 - Only Z. Li is bolded. "Selected" follows the CV's SELECTED tags.
 
@@ -70,5 +71,3 @@ Claude artifact (images go up alongside it as files).
 - Photo crops can be adjusted per person with `photoPosition` in `data/people.json`.
 
 **Copy**: home intro, research-card summaries, page headings, and the Join intro are new short text. Research text has light typo fixes.
-
-**Still stale**: news stops at Jan 2024. Candidates from the CV: NSF CAREER (2025), Gordon Bell finalist (SC25), INCITE 2026–27, Viterbi Junior Faculty Research Award (2026).

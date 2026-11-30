@@ -1,15 +1,86 @@
 [
   {
+    "date": "2026-11",
+    "title": "Group trip to Griffith Observatory",
+    "image": "/img/photos/griffith_view_fall2026.jpg",
+    "body": "<p>The group spent an afternoon at Griffith Observatory, overlooking Los Angeles, followed by a hot pot dinner.</p>"
+  },
+  {
+    "date": "2026-10",
+    "title": "Paper on many-body correlation effects in Fröhlich electron–phonon coupling published in Phys. Rev. Lett.",
+    "body": "<p>Our paper “Many-body correlation effects in Fröhlich electron-phonon coupling,” led by Zien Zhu, is published in <em>Physical Review Letters</em> <strong>137</strong>, 146401 (2026).</p>",
+    "link": {
+      "label": "Read the paper",
+      "url": "https://doi.org/10.1103/2r8c-qw21"
+    }
+  },
+  {
+    "date": "2026-05",
+    "title": "Prof. Li receives the Viterbi Junior Faculty Research Award",
+    "body": "<p>Prof. Zhenglu Li receives the 2026 Junior Faculty Research Award from the USC Viterbi School of Engineering.</p>",
+    "link": {
+      "label": "USC Viterbi news",
+      "url": "https://viterbischool.usc.edu/news/2026/05/the-people-behind-the-work-usc-viterbi-honors-staff-and-faculty-at-2026-awards/"
+    }
+  },
+  {
+    "date": "2026-04",
+    "title": "Paper on moiré excitons in generalized Wigner crystals published in PNAS",
+    "body": "<p>Our paper “Moiré excitons in generalized Wigner crystals,” co-led by Jingyang You and Chih-En Hsu, is published in <em>Proceedings of the National Academy of Sciences</em> <strong>123</strong>, e2531259123 (2026). The work is featured by <a href=\"https://viterbischool.usc.edu/news/2026/04/how-does-electron-structure-impact-light-responses-in-moire-materials/\">USC Viterbi</a>, <a href=\"https://shaastramag.iitm.ac.in/special-feature/hurray-moire\">IIT Madras Shaastra</a>, and <a href=\"https://www.nersc.gov/news-and-events/news/excited-states-framework\">NERSC</a>.</p>",
+    "link": {
+      "label": "Read the paper",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2531259123"
+    }
+  },
+  {
+    "date": "2026-01",
+    "title": "Li Group awarded a 2026–2027 DOE INCITE allocation",
+    "body": "<p>Our group leads a new DOE INCITE project, with co-PIs Mauro Del Ben (LBNL), Felipe da Jornada (Stanford), Steven G. Louie (UC Berkeley/LBNL), Jeffrey B. Neaton (UC Berkeley/LBNL), and Diana Y. Qiu (Yale). The award grants 850,000 GPU node hours for the first year to study excited-state phenomena in quantum materials at the exascale.</p>",
+    "link": {
+      "label": "DOE INCITE fact sheets",
+      "url": "https://doeleadershipcomputing.org/wp-content/uploads/sites/123/2026/05/2026INCITEFactSheets.pdf"
+    }
+  },
+  {
+    "date": "2025-11",
+    "title": "Exascale GW work named an ACM Gordon Bell Prize finalist at SC25",
+    "body": "<p>Our paper “Advancing quantum many-body <em>GW</em> calculations on exascale supercomputing platforms,” led by Benran Zhang in collaboration with LBNL, Stanford, and UC Berkeley, is published at SC25 and named a finalist for the 2025 ACM Gordon Bell Prize. The work is featured by <a href=\"https://www.olcf.ornl.gov/2025/11/17/frontier-simulations-spin-up-new-details-for-quantum-understanding/\">OLCF</a>, <a href=\"https://www.alcf.anl.gov/news/argonne-s-aurora-supercomputer-helps-power-breakthrough-simulations-quantum-materials\">ALCF</a>, <a href=\"https://cs.lbl.gov/news-and-events/news/2025/nersc-supports-two-gordon-bell-finalists/\">NERSC</a>, and <a href=\"https://community.intel.com/t5/Blogs/Tech-Innovation/Artificial-Intelligence-AI/Argonne-s-Aurora-Supercomputer-Helps-Power-Breakthrough/post/1726379\">Intel</a>.</p>",
+    "link": {
+      "label": "Read the paper",
+      "url": "https://doi.org/10.1145/3712285.3772093"
+    }
+  },
+  {
+    "date": "2025-05-28",
+    "title": "Prof. Li receives the NSF CAREER Award",
+    "body": "<p>Prof. Zhenglu Li receives a 2025 NSF CAREER Award for the project “Coupling between correlated electrons and phonons from first principles.”</p>",
+    "link": {
+      "label": "USC Viterbi news",
+      "url": "https://viterbischool.usc.edu/?p=78255"
+    }
+  },
+  {
+    "date": "2025-03",
+    "title": "Paper on electron–phonon coupling in a kagome superconductor published in Phys. Rev. Lett.",
+    "body": "<p>Our paper “Diverse manifestations of electron-phonon coupling in a kagome superconductor,” by Jingyang You, Chih-En Hsu, Mauro Del Ben, and Zhenglu Li, is published in <em>Physical Review Letters</em> <strong>134</strong>, 106401 (2025). The work is featured by <a href=\"https://viterbischool.usc.edu/news/2025/04/new-insight-into-unique-kagome-superconductors-that-could-advance-applications-of-quantum-materials/\">USC Viterbi</a>.</p>",
+    "link": {
+      "label": "Read the paper",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.106401"
+    }
+  },
+  {
+    "date": "2025",
+    "title": "Workshop on computational materials science and high-performance computing at USC",
+    "body": "<p>Our group organizes the Workshop on Computational Materials Science and High-Performance Computing at USC, held since 2025.</p>"
+  },
+  {
     "date": "2024-01-01",
     "title": "Li Group awarded DOE INCITE allocation on Frontier",
     "body": "<p>Our group, jointly with Dr. Mauro Del Ben (LBNL), is awarded a DOE INCITE allocation to access the Frontier supercomputer at the Oak Ridge Leadership Computing Facility (OLCF). This award enables exascale many-body perturbation theory and electron–phonon coupling research in the group.</p>",
-    "link": { "label": "DOE INCITE fact sheets", "url": "https://doeleadershipcomputing.org/wp-content/uploads/sites/123/2024/05/2024INCITEFactSheets.pdf" }
-  },
-  {
-    "date": "2023-03-14",
-    "title": "Li Group awarded TACC Pathways computation allocation on Frontera",
-    "image": "/img/news/tacc-frontera.jpg",
-    "body": "<p>Our group receives a TACC Pathways computation allocation on the supercomputer Frontera. This computation allocation will support our research in excited states and electron–phonon coupling in quantum materials.</p>"
+    "link": {
+      "label": "DOE INCITE fact sheets",
+      "url": "https://doeleadershipcomputing.org/wp-content/uploads/sites/123/2024/05/2024INCITEFactSheets.pdf"
+    }
   },
   {
     "date": "2023-01-01",

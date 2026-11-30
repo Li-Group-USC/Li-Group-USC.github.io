@@ -1,10 +1,20 @@
 {
-  "source": "Z. Li CV (May 20, 2026) for papers 1–46 and corresponding authors (underlined in CV); Google Scholar for newer items; all journal metadata checked against Crossref, preprints against arXiv. Corresponding authors for papers not on the CV are from the publisher page.",
+  "source": "Z. Li CV (November 30, 2026) for numbering, SELECTED tags, press links and corresponding authors (underlined in CV); journal metadata checked against Crossref, preprints against arXiv. Published papers are numbered in CV order; CV entries without a journal reference or arXiv number are not listed.",
   "scholar": "https://scholar.google.com/citations?user=H71dVrcAAAAJ&hl=en",
   "items": [
     {
       "id": "52",
       "n": 52,
+      "year": 2026,
+      "status": "published",
+      "authors": "J. Zhou, B. Zhou, C.-E. Hsu, K. Pettersen, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, <strong>Z. Li</strong>, Y. Huang, and X. Duan*",
+      "title": "Molecular engineering stabilizes the commensurate charge density wave state in 1<em>T</em>-TaS<sub>2</sub>/arginine hybrid superlattices",
+      "venue": "Nature Chem. <strong>18</strong>, 1855",
+      "url": "https://doi.org/10.1038/s41557-026-02241-3"
+    },
+    {
+      "id": "51",
+      "n": 51,
       "year": 2026,
       "status": "published",
       "selected": true,
@@ -14,34 +24,24 @@
       "url": "https://doi.org/10.1103/2r8c-qw21"
     },
     {
-      "id": "51",
-      "n": 51,
-      "year": 2026,
-      "status": "published",
-      "authors": "J. Zhou, B. Zhou, C.-E. Hsu, K. Pettersen, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, <strong>Z. Li</strong>, Y. Huang, and X. Duan*",
-      "title": "Molecular engineering stabilizes the commensurate charge density wave state in 1<em>T</em>-TaS<sub>2</sub>/arginine hybrid superlattices",
-      "venue": "Nature Chem.",
-      "url": "https://doi.org/10.1038/s41557-026-02241-3"
-    },
-    {
       "id": "50",
       "n": 50,
-      "year": 2026,
-      "status": "published",
-      "authors": "D. Yang, J. Liang, H. Hu, N. Kaushal, C.-E. Hsu, K. Watanabe, T. Taniguchi, J. I. Dadap, <strong>Z. Li</strong>, M. Franz, and Z. Ye*",
-      "title": "Correlated insulating states in slow Dirac fermions on a honeycomb moiré superlattice",
-      "venue": "Nature Commun. <strong>17</strong>, 9752",
-      "url": "https://doi.org/10.1038/s41467-026-76783-y"
-    },
-    {
-      "id": "49",
-      "n": 49,
       "year": 2026,
       "status": "published",
       "authors": "K. Zhang, M.-R. Cai, T. Bhagde, L. Lam, B. Zhang, C.-E. Hsu, Z. Zhu, M. Iwai, S. Takahashi, Q. Li, S.-J. Yang, <strong>Z. Li</strong>, and G. R. Fleming*",
       "title": "Vibronic coherence in a minimal pigment–protein complex probed by two-dimensional electronic-vibrational spectroscopy",
       "venue": "J. Phys. Chem. B <strong>130</strong>, 8363",
       "url": "https://doi.org/10.1021/acs.jpcb.6c02486"
+    },
+    {
+      "id": "49",
+      "n": 49,
+      "year": 2026,
+      "status": "published",
+      "authors": "D. Yang, J. Liang, H. Hu, N. Kaushal, C.-E. Hsu, K. Watanabe, T. Taniguchi, J. I. Dadap, <strong>Z. Li</strong>, M. Franz, and Z. Ye*",
+      "title": "Correlated insulating states in slow Dirac fermions on a honeycomb moiré superlattice",
+      "venue": "Nature Commun. <strong>17</strong>, 9752",
+      "url": "https://doi.org/10.1038/s41467-026-76783-y"
     },
     {
       "id": "48",
@@ -58,32 +58,37 @@
       "n": 47,
       "year": 2026,
       "status": "published",
-      "authors": "N. M. Tubman*, C. J. N. Coveney, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
-      "title": "Theory of <em>ab initio</em> downfolding with arbitrary-range electron-phonon coupling",
-      "venue": "Phys. Rev. B <strong>113</strong>, 245144",
-      "url": "https://doi.org/10.1103/7hqv-hn2v"
-    },
-    {
-      "id": "46",
-      "n": 46,
-      "year": 2026,
-      "status": "published",
-      "selected": true,
       "authors": "N. Pant, S. Tiwari, S. G. Louie, <strong>Z. Li</strong>, and F. Giustino*",
       "title": "First-principles predictions of carrier mobility with record accuracy using <em>GW</em> perturbation theory",
       "venue": "Phys. Rev. Lett. <strong>137</strong>, 056303",
       "url": "https://doi.org/10.1103/83vn-7zyw"
     },
     {
+      "id": "46",
+      "n": 46,
+      "year": 2026,
+      "status": "published",
+      "authors": "N. M. Tubman*, C. J. N. Coveney, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
+      "title": "Theory of <em>ab initio</em> downfolding with arbitrary-range electron-phonon coupling",
+      "venue": "Phys. Rev. B <strong>113</strong>, 245144",
+      "url": "https://doi.org/10.1103/7hqv-hn2v"
+    },
+    {
       "id": "45",
       "n": 45,
       "year": 2026,
       "status": "published",
-      "selected": true,
       "authors": "X. Gong, <strong>Z. Li</strong>, and S. G. Louie*",
       "title": "Large many-electron effects in the temperature-dependent electron-phonon renormalization of semiconductor band gaps",
       "venue": "Phys. Rev. Lett. <strong>136</strong>, 216401",
-      "url": "https://doi.org/10.1103/6m5p-mmg3"
+      "url": "https://doi.org/10.1103/6m5p-mmg3",
+      "note": "Editors’ Suggestion",
+      "press": [
+        {
+          "label": "Physics Synopsis",
+          "url": "https://physics.aps.org/articles/v19/s66"
+        }
+      ]
     },
     {
       "id": "44",
@@ -99,6 +104,14 @@
         {
           "label": "USC Viterbi",
           "url": "https://viterbischool.usc.edu/news/2026/04/how-does-electron-structure-impact-light-responses-in-moire-materials/"
+        },
+        {
+          "label": "IIT Madras Shaastra",
+          "url": "https://shaastramag.iitm.ac.in/special-feature/hurray-moire"
+        },
+        {
+          "label": "NERSC",
+          "url": "https://www.nersc.gov/news-and-events/news/excited-states-framework"
         }
       ]
     },
@@ -603,6 +616,34 @@
     }
   ],
   "preprints": [
+    {
+      "id": "2611.34900",
+      "year": 2026,
+      "status": "submitted",
+      "selected": true,
+      "authors": "H. Hu, C.-E. Hsu, K. Watanabe, T. Taniguchi, H.-C. Hsueh, <strong>Z. Li</strong>*, and Z. Ye*",
+      "title": "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking",
+      "venue": "arXiv:2611.34900",
+      "url": "https://arxiv.org/abs/2611.34900"
+    },
+    {
+      "id": "2610.20779",
+      "year": 2026,
+      "status": "submitted",
+      "authors": "B. Zhang, B. Lee, Z. Zhu, C.-E. Hsu, Z. Zheng, H.-C. Hsueh, Y. W. Choi, M. Del Ben, and <strong>Z. Li</strong>*",
+      "title": "Enabling large language model agents for high-fidelity many-body perturbation theory calculations",
+      "venue": "arXiv:2610.20779",
+      "url": "https://arxiv.org/abs/2610.20779"
+    },
+    {
+      "id": "2609.34536",
+      "year": 2026,
+      "status": "submitted",
+      "authors": "A. Khandelwal, B. Zhang, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
+      "title": "Magneto-optical Kerr spectroscopy of exciton Rydberg states in a magnetic van der Waals heterostructure",
+      "venue": "arXiv:2609.34536",
+      "url": "https://arxiv.org/abs/2609.34536"
+    },
     {
       "id": "2607.15411",
       "year": 2026,

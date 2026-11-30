@@ -52,7 +52,8 @@ export type ResearchArea = {
 };
 
 export type NewsItem = { date: string; title: string; body: string; image?: string; link?: { label: string; url: string } };
-export type Photo = { file: string; caption: string; when: string };
+/** `position` is an optional CSS object-position for the home-page carousel crop, e.g. "50% 20%". */
+export type Photo = { file: string; caption: string; when: string; position?: string };
 
 export const site: Site = siteJson;
 export const people: People = peopleJson;
@@ -67,5 +68,11 @@ export const pubById = (id: string) => publications.find((p) => p.id === id) ?? 
 /** Prefix public asset paths so they also work under a GitHub Pages project basePath. */
 export const asset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
 
-export const formatDate = (iso: string, opts: Intl.DateTimeFormatOptions = { year: "numeric", month: "short", day: "numeric" }) =>
-  new Date(`${iso}T12:00:00`).toLocaleDateString("en-US", opts);
+/** Dates may be "YYYY-MM-DD", "YYYY-MM" or "YYYY"; only the parts that are given are shown. */
+export const formatDate = (iso: string, opts: Intl.DateTimeFormatOptions = { year: "numeric", month: "short", day: "numeric" }) => {
+  const parts = iso.split("-").length;
+  const shown: Intl.DateTimeFormatOptions = { ...opts };
+  if (parts < 3) delete shown.day;
+  if (parts < 2) delete shown.month;
+  return new Date(`${[iso, "01", "01"].slice(0, 4 - parts).join("-")}T12:00:00`).toLocaleDateString("en-US", shown);
+};
