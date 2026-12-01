@@ -6,7 +6,7 @@ import PubItem from "./PubItem";
 
 const stripTags = (s: string) => s.replace(/<[^>]+>/g, "");
 type Filter = "all" | "selected" | number | "older";
-/** The group started in 2023; earlier papers are shown as one "Before 2023" section. */
+/** The group started at USC in January 2023: the filter buttons offer each year since, plus one "Before 2023". The list itself is always split by year. */
 const GROUP_START = 2023;
 
 export default function PublicationList({ pubs, preprints }: { pubs: Publication[]; preprints: Publication[] }) {
@@ -36,13 +36,8 @@ export default function PublicationList({ pubs, preprints }: { pubs: Publication
       return true;
     });
     const byYear = new Map<number, Publication[]>();
-    for (const p of shown) {
-      const key = p.year < oldest ? 0 : p.year;
-      byYear.set(key, [...(byYear.get(key) ?? []), p]);
-    }
-    return [...byYear.entries()]
-      .sort((a, b) => b[0] - a[0])
-      .map(([y, items]) => ({ label: y === 0 ? `Before ${oldest}` : String(y), items }));
+    for (const p of shown) byYear.set(p.year, [...(byYear.get(p.year) ?? []), p]);
+    return [...byYear.entries()].sort((a, b) => b[0] - a[0]).map(([y, items]) => ({ label: String(y), items }));
   })();
 
   const filters: { key: Filter; label: string }[] = [
