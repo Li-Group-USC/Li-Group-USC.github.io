@@ -19,7 +19,8 @@ export default function SiteHeader() {
 
   useEffect(() => setOpen(false), [pathname]);
 
-  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  const path = pathname.replace(/\/+$/, "") || "/";
+  const isActive = (href: string) => (href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`));
 
   return (
     <header className={`site-header${scrolled ? " scrolled" : ""}`}>
