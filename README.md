@@ -62,7 +62,7 @@ Claude artifact (images go up alongside it as files).
   (the CV omits S. Ding and Z. Kang). The arXiv record of the TDaGW preprint lists H.-C. Hsueh before T. Cao.
 - `press` links and `note`s (Editors' Suggestion, Gordon Bell finalist) follow the CV's "News:" lines.
 - Excluded: arXiv:2503.04334 (on Scholar, but Zhenglu Li is not an author), and Agents' Last Exam (removed on request).
-- Only Z. Li is bolded. "Selected" follows the CV's SELECTED tags.
+- Z. Li and Li group students and postdocs are bolded, per paper, following the CV's `*` marks. "Selected" follows the CV's SELECTED tags.
 
 **People**
 - New: Namana Venkatareddy and Mingrui Lai (postdocs; photos from Google Scholar, which are low resolution), and Yunshuo

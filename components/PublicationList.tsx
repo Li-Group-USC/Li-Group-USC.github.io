@@ -64,7 +64,7 @@ export default function PublicationList({ pubs, preprints }: { pubs: Publication
           ))}
         </div>
       </div>
-      <p className="legend">* corresponding author · † equal contribution</p>
+      <p className="legend">Bold: Li group members · * corresponding author · † equal contribution</p>
 
       {groups.length === 0 && <p className="empty">No publications match “{query}”.</p>}
 

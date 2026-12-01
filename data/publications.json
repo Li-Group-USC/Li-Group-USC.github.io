@@ -1,5 +1,5 @@
 {
-  "source": "Z. Li CV (November 30, 2026) for order, SELECTED tags, press links and corresponding authors (underlined in CV); journal metadata checked against Crossref, preprints against arXiv. Papers and preprints share one numbered list: published papers in CV order, preprints strictly by arXiv number; CV entries without a journal reference or arXiv number are not listed, so numbers above 50 run below the CV's.",
+  "source": "Z. Li CV (November 30, 2026) for order, SELECTED tags, press links, corresponding authors (underlined in CV) and Li group members (starred in CV, bold here); journal metadata checked against Crossref, preprints against arXiv. Papers and preprints share one numbered list: published papers in CV order, preprints strictly by arXiv number; CV entries without a journal reference or arXiv number are not listed, so numbers above 50 run below the CV's.",
   "scholar": "https://scholar.google.com/citations?user=H71dVrcAAAAJ&hl=en",
   "items": [
     {
@@ -7,7 +7,7 @@
       "n": 58,
       "year": 2026,
       "status": "published",
-      "authors": "J. Zhou, B. Zhou, C.-E. Hsu, K. Pettersen, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, <strong>Z. Li</strong>, Y. Huang, and X. Duan*",
+      "authors": "J. Zhou, B. Zhou, <strong>C.-E. Hsu</strong>, <strong>K. Pettersen</strong>, J. Zhou, Z. Wan, X. Yan, H. Ren, Q. Qian, A. Zhang, B. Peng, R. Tang, X. Pan, Z. Sofer, H.-C. Hsueh, <strong>Z. Li</strong>, Y. Huang, and X. Duan*",
       "title": "Molecular engineering stabilizes the commensurate charge density wave state in 1<em>T</em>-TaS<sub>2</sub>/arginine hybrid superlattices",
       "venue": "Nature Chem. <strong>18</strong>, 1855",
       "url": "https://doi.org/10.1038/s41557-026-02241-3"
@@ -18,7 +18,7 @@
       "year": 2026,
       "status": "published",
       "selected": true,
-      "authors": "Z. Zhu, C.-E. Hsu, B. Zhang, Z. Zheng, M. Del Ben, A. M. Alvertis, H.-C. Hsueh, and <strong>Z. Li</strong>*",
+      "authors": "<strong>Z. Zhu</strong>, <strong>C.-E. Hsu</strong>, <strong>B. Zhang</strong>, <strong>Z. Zheng</strong>, M. Del Ben, A. M. Alvertis, H.-C. Hsueh, and <strong>Z. Li</strong>*",
       "title": "Many-body correlation effects in Fröhlich electron-phonon coupling",
       "venue": "Phys. Rev. Lett. <strong>137</strong>, 146401",
       "url": "https://doi.org/10.1103/2r8c-qw21"
@@ -28,7 +28,7 @@
       "n": 54,
       "year": 2026,
       "status": "published",
-      "authors": "K. Zhang, M.-R. Cai, T. Bhagde, L. Lam, B. Zhang, C.-E. Hsu, Z. Zhu, M. Iwai, S. Takahashi, Q. Li, S.-J. Yang, <strong>Z. Li</strong>, and G. R. Fleming*",
+      "authors": "K. Zhang, M.-R. Cai, T. Bhagde, L. Lam, <strong>B. Zhang</strong>, <strong>C.-E. Hsu</strong>, <strong>Z. Zhu</strong>, M. Iwai, S. Takahashi, Q. Li, S.-J. Yang, <strong>Z. Li</strong>, and G. R. Fleming*",
       "title": "Vibronic coherence in a minimal pigment–protein complex probed by two-dimensional electronic-vibrational spectroscopy",
       "venue": "J. Phys. Chem. B <strong>130</strong>, 8363",
       "url": "https://doi.org/10.1021/acs.jpcb.6c02486"
@@ -38,7 +38,7 @@
       "n": 49,
       "year": 2026,
       "status": "published",
-      "authors": "D. Yang, J. Liang, H. Hu, N. Kaushal, C.-E. Hsu, K. Watanabe, T. Taniguchi, J. I. Dadap, <strong>Z. Li</strong>, M. Franz, and Z. Ye*",
+      "authors": "D. Yang, J. Liang, H. Hu, N. Kaushal, <strong>C.-E. Hsu</strong>, K. Watanabe, T. Taniguchi, J. I. Dadap, <strong>Z. Li</strong>, M. Franz, and Z. Ye*",
       "title": "Correlated insulating states in slow Dirac fermions on a honeycomb moiré superlattice",
       "venue": "Nature Commun. <strong>17</strong>, 9752",
       "url": "https://doi.org/10.1038/s41467-026-76783-y"
@@ -68,7 +68,7 @@
       "n": 46,
       "year": 2026,
       "status": "published",
-      "authors": "N. M. Tubman*, C. J. N. Coveney, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
+      "authors": "N. M. Tubman*, C. J. N. Coveney, <strong>C.-E. Hsu</strong>, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
       "title": "Theory of <em>ab initio</em> downfolding with arbitrary-range electron-phonon coupling",
       "venue": "Phys. Rev. B <strong>113</strong>, 245144",
       "url": "https://doi.org/10.1103/7hqv-hn2v"
@@ -96,7 +96,7 @@
       "year": 2026,
       "status": "published",
       "selected": true,
-      "authors": "J.-Y. You<sup>†</sup>, C.-E. Hsu<sup>†</sup>, Z. Zhu, B. Zhang, Z. Ye, M. H. Naik, T. Cao, H.-C. Hsueh, S. G. Louie*, M. Del Ben*, and <strong>Z. Li</strong>*",
+      "authors": "<strong>J.-Y. You</strong><sup>†</sup>, <strong>C.-E. Hsu</strong><sup>†</sup>, <strong>Z. Zhu</strong>, <strong>B. Zhang</strong>, Z. Ye, M. H. Naik, T. Cao, H.-C. Hsueh, S. G. Louie*, M. Del Ben*, and <strong>Z. Li</strong>*",
       "title": "Moiré excitons in generalized Wigner crystals",
       "venue": "Proc. Natl. Acad. Sci. <strong>123</strong>, e2531259123",
       "url": "https://www.pnas.org/doi/10.1073/pnas.2531259123",
@@ -131,7 +131,7 @@
       "year": 2025,
       "status": "published",
       "selected": true,
-      "authors": "B. Zhang, D. Weinberg, C.-E. Hsu, A. R. Altman, Y. Shi, J. B. White III, D. Vigil-Fowler, S. G. Louie, J. R. Deslippe, F. H. da Jornada, <strong>Z. Li</strong>*, and M. Del Ben*",
+      "authors": "<strong>B. Zhang</strong>, D. Weinberg, <strong>C.-E. Hsu</strong>, A. R. Altman, Y. Shi, J. B. White III, D. Vigil-Fowler, S. G. Louie, J. R. Deslippe, F. H. da Jornada, <strong>Z. Li</strong>*, and M. Del Ben*",
       "title": "Advancing quantum many-body <em>GW</em> calculations on exascale supercomputing platforms",
       "venue": "SC25: International Conference for High Performance Computing, Networking, Storage, and Analysis <strong>1</strong>, 48",
       "url": "https://doi.org/10.1145/3712285.3772093",
@@ -200,7 +200,7 @@
       "n": 37,
       "year": 2025,
       "status": "published",
-      "authors": "E. Kogler, D. Spath, R. Lucrezi, H. Mori, Z. Zhu, <strong>Z. Li</strong>, E. R. Margine, and C. Heil*",
+      "authors": "E. Kogler, D. Spath, R. Lucrezi, H. Mori, <strong>Z. Zhu</strong>, <strong>Z. Li</strong>, E. R. Margine, and C. Heil*",
       "title": "IsoME: Streamlining high-precision Eliashberg calculations",
       "venue": "Comput. Phys. Commun. <strong>315</strong>, 109720",
       "url": "https://doi.org/10.1016/j.cpc.2025.109720"
@@ -210,7 +210,7 @@
       "n": 36,
       "year": 2025,
       "status": "published",
-      "authors": "T.-H. Wu, C.-E. Hsu, R. K. Ulaganathan, R. Sankar, <strong>Z. Li</strong>, C.-C. Lee, C.-S. Chang, and K.-H. Lin*",
+      "authors": "T.-H. Wu, <strong>C.-E. Hsu</strong>, R. K. Ulaganathan, R. Sankar, <strong>Z. Li</strong>, C.-C. Lee, C.-S. Chang, and K.-H. Lin*",
       "title": "Anisotropic screening of excitons in van der Waals materials",
       "venue": "npj 2D Mater. Appl. <strong>9</strong>, 37",
       "url": "https://www.nature.com/articles/s41699-025-00565-1"
@@ -221,7 +221,7 @@
       "year": 2025,
       "status": "published",
       "selected": true,
-      "authors": "J.-Y. You, C.-E. Hsu, M. Del Ben, and <strong>Z. Li</strong>*",
+      "authors": "<strong>J.-Y. You</strong>, <strong>C.-E. Hsu</strong>, M. Del Ben, and <strong>Z. Li</strong>*",
       "title": "Diverse manifestations of electron-phonon coupling in a kagome superconductor",
       "venue": "Phys. Rev. Lett. <strong>134</strong>, 106401",
       "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.106401",
@@ -238,7 +238,7 @@
       "year": 2025,
       "status": "published",
       "selected": true,
-      "authors": "J.-Y. You, Z. Zhu, M. Del Ben, W. Chen, and <strong>Z. Li</strong>*",
+      "authors": "<strong>J.-Y. You</strong>, <strong>Z. Zhu</strong>, M. Del Ben, W. Chen, and <strong>Z. Li</strong>*",
       "title": "Unlikelihood of a phonon mechanism for the high-temperature superconductivity in La<sub>3</sub>Ni<sub>2</sub>O<sub>7</sub>",
       "venue": "npj Comput. Mater. <strong>11</strong>, 3",
       "url": "https://www.nature.com/articles/s41524-024-01483-4"
@@ -622,7 +622,7 @@
       "year": 2026,
       "status": "submitted",
       "selected": true,
-      "authors": "H. Hu, C.-E. Hsu, K. Watanabe, T. Taniguchi, H.-C. Hsueh, <strong>Z. Li</strong>*, and Z. Ye*",
+      "authors": "H. Hu, <strong>C.-E. Hsu</strong>, K. Watanabe, T. Taniguchi, H.-C. Hsueh, <strong>Z. Li</strong>*, and Z. Ye*",
       "title": "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking",
       "venue": "arXiv:2611.34900",
       "url": "https://arxiv.org/abs/2611.34900"
@@ -632,7 +632,7 @@
       "n": 56,
       "year": 2026,
       "status": "submitted",
-      "authors": "B. Zhang, B. Lee, Z. Zhu, C.-E. Hsu, Z. Zheng, H.-C. Hsueh, Y. W. Choi, M. Del Ben, and <strong>Z. Li</strong>*",
+      "authors": "<strong>B. Zhang</strong>, <strong>B. Lee</strong>, <strong>Z. Zhu</strong>, <strong>C.-E. Hsu</strong>, <strong>Z. Zheng</strong>, H.-C. Hsueh, Y. W. Choi, M. Del Ben, and <strong>Z. Li</strong>*",
       "title": "Enabling large language model agents for high-fidelity many-body perturbation theory calculations",
       "venue": "arXiv:2610.20779",
       "url": "https://arxiv.org/abs/2610.20779"
@@ -642,7 +642,7 @@
       "n": 55,
       "year": 2026,
       "status": "submitted",
-      "authors": "A. Khandelwal, B. Zhang, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
+      "authors": "A. Khandelwal, <strong>B. Zhang</strong>, M. Jena, Z. Wen, K. Watanabe, T. Taniguchi, S. P. Dash, <strong>Z. Li</strong>, R. Kitaura, B. Prasad, and D. Kozawa",
       "title": "Magneto-optical Kerr spectroscopy of exciton Rydberg states in a magnetic van der Waals heterostructure",
       "venue": "arXiv:2609.34536",
       "url": "https://arxiv.org/abs/2609.34536"
@@ -653,7 +653,7 @@
       "year": 2026,
       "status": "submitted",
       "selected": true,
-      "authors": "Z. Zheng, B. Zhang, J. Ruan, C.-E. Hsu, Z. Zhu, S. Pokawanvit, F. H. da Jornada, H.-C. Hsueh, T. Cao, M. Del Ben, Y.-H. Chan*, S. G. Louie*, and <strong>Z. Li</strong>*",
+      "authors": "<strong>Z. Zheng</strong>, <strong>B. Zhang</strong>, J. Ruan, <strong>C.-E. Hsu</strong>, <strong>Z. Zhu</strong>, S. Pokawanvit, F. H. da Jornada, H.-C. Hsueh, T. Cao, M. Del Ben, Y.-H. Chan*, S. G. Louie*, and <strong>Z. Li</strong>*",
       "title": "<em>Ab initio</em> time-dependent <em>GW</em> approach for nonequilibrium exciton-phonon coupled dynamics across momentum space",
       "venue": "arXiv:2607.15411",
       "url": "https://arxiv.org/abs/2607.15411"
@@ -673,7 +673,7 @@
       "n": 51,
       "year": 2026,
       "status": "submitted",
-      "authors": "H. Yao, Q. Li, C.-E. Hsu, T. Taniguchi, K. Watanabe, H.-C. Hsueh, <strong>Z. Li</strong>, and A. Y. Joe",
+      "authors": "H. Yao, Q. Li, <strong>C.-E. Hsu</strong>, T. Taniguchi, K. Watanabe, H.-C. Hsueh, <strong>Z. Li</strong>, and A. Y. Joe",
       "title": "Layer-tunable Hubbard bands probed via moiré excitons in MoSe<sub>2</sub>/WS<sub>2</sub> heterostructures",
       "venue": "arXiv:2606.25071",
       "url": "https://arxiv.org/abs/2606.25071"
@@ -683,7 +683,7 @@
       "n": 50,
       "year": 2025,
       "status": "submitted",
-      "authors": "C. J. N. Coveney, N. M. Tubman*, C.-E. Hsu, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
+      "authors": "C. J. N. Coveney, N. M. Tubman*, <strong>C.-E. Hsu</strong>, A. Montoya-Castillo, M. R. Filip, J. B. Neaton, <strong>Z. Li</strong>, V. Vlcek, and A. M. Alvertis*",
       "title": "Phonon-mediated electron attraction in SrTiO<sub>3</sub> via the generalized Fröhlich and deformation potential mechanisms",
       "venue": "arXiv:2501.17230",
       "url": "https://arxiv.org/abs/2501.17230"
