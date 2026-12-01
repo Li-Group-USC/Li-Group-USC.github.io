@@ -622,7 +622,7 @@
       "year": 2026,
       "status": "submitted",
       "selected": true,
-      "authors": "H. Hu, <strong>C.-E. Hsu</strong>, K. Watanabe, T. Taniguchi, H.-C. Hsueh, <strong>Z. Li</strong>*, and Z. Ye*",
+      "authors": "H. Hu<sup>†</sup>, <strong>C.-E. Hsu</strong><sup>†</sup>, K. Watanabe, T. Taniguchi, H.-C. Hsueh, <strong>Z. Li</strong>*, and Z. Ye*",
       "title": "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking",
       "venue": "arXiv:2611.34900",
       "url": "https://arxiv.org/abs/2611.34900"
