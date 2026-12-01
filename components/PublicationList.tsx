@@ -6,6 +6,8 @@ import PubItem from "./PubItem";
 
 const stripTags = (s: string) => s.replace(/<[^>]+>/g, "");
 type Filter = "all" | "selected" | number | "older";
+/** The group started in 2023; earlier papers are shown as one "Before 2023" section. */
+const GROUP_START = 2023;
 
 export default function PublicationList({ pubs, preprints }: { pubs: Publication[]; preprints: Publication[] }) {
   const [query, setQuery] = useState("");
@@ -15,7 +17,7 @@ export default function PublicationList({ pubs, preprints }: { pubs: Publication
   const all = useMemo(() => [...pubs, ...preprints].sort((a, b) => (b.n ?? 0) - (a.n ?? 0)), [pubs, preprints]);
 
   const recentYears = useMemo(
-    () => [...new Set(all.map((p) => p.year))].sort((a, b) => b - a).filter((y) => y >= 2022),
+    () => [...new Set(all.map((p) => p.year))].sort((a, b) => b - a).filter((y) => y >= GROUP_START),
     [all],
   );
   const oldest = Math.min(...recentYears);
@@ -34,8 +36,13 @@ export default function PublicationList({ pubs, preprints }: { pubs: Publication
       return true;
     });
     const byYear = new Map<number, Publication[]>();
-    for (const p of shown) byYear.set(p.year, [...(byYear.get(p.year) ?? []), p]);
-    return [...byYear.entries()].sort((a, b) => b[0] - a[0]).map(([y, items]) => ({ label: String(y), items }));
+    for (const p of shown) {
+      const key = p.year < oldest ? 0 : p.year;
+      byYear.set(key, [...(byYear.get(key) ?? []), p]);
+    }
+    return [...byYear.entries()]
+      .sort((a, b) => b[0] - a[0])
+      .map(([y, items]) => ({ label: y === 0 ? `Before ${oldest}` : String(y), items }));
   })();
 
   const filters: { key: Filter; label: string }[] = [
